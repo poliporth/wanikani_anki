@@ -1,0 +1,167 @@
+# Shared by every WaniKani level deck: the note type and the SRS preset.
+# Level files (levels/12.toml, ...) only carry the deck name and the items.
+#
+# The ids are fixed on purpose: when you rebuild and re-import, Anki recognises
+# the same note type / preset and updates them instead of creating copies.
+
+# ---------------------------------------------------------------- note type --
+
+[notetype]
+name = "WaniKani item"
+id = 1733917200001
+# The first field is the sort field and must never be empty, so it is Meaning.
+fields = ["Meaning", "Reading", "Characters", "Type", "URL", "Image", "Hint"]
+
+css = '''
+.card {
+  margin: 0;
+  padding: 1.2rem .8rem 2rem;
+  background: #f2f3f5;
+  color: #1d1f23;
+  font-family: "Noto Sans", "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Segoe UI", sans-serif;
+  font-size: 18px;
+  line-height: 1.4;
+  text-align: center;
+}
+.card.nightMode, .card.night_mode { background: #1b1c1f; color: #e8e9ec; }
+
+[lang="ja"] {
+  font-family: "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", "IPAexGothic", sans-serif;
+}
+
+/* One plate per card: coloured glyph block on top, question strip below.
+   Colours follow WaniKani's own coding: radical blue, kanji pink, vocabulary violet. */
+.wk { max-width: 34rem; margin: 0 auto; }
+.plate { border-radius: 14px; overflow: hidden; }
+
+.glyph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 10rem;
+  padding: 1.4rem 1rem;
+  color: #fff;
+  font-size: clamp(3.5rem, 17vw, 7.5rem);
+  line-height: 1.15;
+}
+.Radical .glyph { background: #0093dd; }
+.Kanji .glyph { background: #e0009a; }
+.Vocabulary .glyph { background: #9a00e6; font-size: clamp(2.4rem, 11vw, 4.8rem); }
+
+.glyph img { max-height: 7rem; width: auto; filter: brightness(0) invert(1); }
+.hint-kanji { display: block; font-size: .62em; letter-spacing: .12em; }
+.hint-note { display: block; margin-top: .5rem; font-size: .2em; line-height: 1.3; }
+
+/* Question strip: light = meaning, dark = reading (as in WaniKani reviews). */
+.ask { padding: .6rem 1rem; font-size: 1rem; font-weight: 600; }
+.ask-meaning { background: #e3e5e9; color: #1d1f23; }
+.ask-reading { background: #2b2d33; color: #f4f5f7; }
+.card.nightMode .ask-meaning, .card.night_mode .ask-meaning { background: #34363c; color: #f0f1f3; }
+.card.nightMode .ask-reading, .card.night_mode .ask-reading { background: #0f1012; }
+
+.ask-meaning::before { content: "Meaning"; }
+.ask-reading::before { content: "Reading"; }
+.Radical .ask-meaning::before { content: "Radical name"; }
+.Kanji .ask-meaning::before { content: "Kanji meaning"; }
+.Vocabulary .ask-meaning::before { content: "Vocabulary meaning"; }
+.Kanji .ask-reading::before { content: "Kanji reading"; }
+.Vocabulary .ask-reading::before { content: "Vocabulary reading"; }
+
+.answer { margin-top: 1.6rem; }
+.primary { font-size: 2.1rem; font-weight: 600; line-height: 1.25; }
+.primary[lang="ja"] { font-size: 2.6rem; font-weight: 500; }
+.secondary { margin-top: .5rem; font-size: 1.25rem; opacity: .72; }
+.source { display: inline-block; margin-top: 1.6rem; font-size: .85rem; color: inherit; opacity: .55; text-decoration: underline; }
+'''
+
+[[notetype.templates]]
+name = "Meaning"
+front = '''
+<div class="wk {{Type}}">
+  <div class="plate">
+    <div class="glyph" lang="ja">{{#Characters}}{{Characters}}{{/Characters}}{{^Characters}}{{#Image}}{{Image}}{{/Image}}{{^Image}}{{Hint}}{{/Image}}{{/Characters}}</div>
+    <div class="ask ask-meaning"></div>
+  </div>
+</div>
+'''
+back = '''
+{{FrontSide}}
+<div id="answer" class="answer">
+  <div class="primary">{{Meaning}}</div>
+  {{#Reading}}<div class="secondary" lang="ja">{{Reading}}</div>{{/Reading}}
+  <a class="source" href="{{URL}}">Open on WaniKani</a>
+</div>
+'''
+
+# Only generated when the Reading field is filled (kanji and vocabulary written
+# with kanji). Radicals and kana-only words get a Meaning card only, as on WaniKani.
+[[notetype.templates]]
+name = "Reading"
+front = '''
+{{#Reading}}
+<div class="wk {{Type}}">
+  <div class="plate">
+    <div class="glyph" lang="ja">{{Characters}}</div>
+    <div class="ask ask-reading"></div>
+  </div>
+</div>
+{{/Reading}}
+'''
+back = '''
+{{FrontSide}}
+<div id="answer" class="answer">
+  <div class="primary" lang="ja">{{Reading}}</div>
+  <div class="secondary">{{Meaning}}</div>
+  <a class="source" href="{{URL}}">Open on WaniKani</a>
+</div>
+'''
+
+# ------------------------------------------------------------------- preset --
+#
+# WaniKani (levels 3+)          ->  Anki
+#   lesson -> Apprentice 1      ->  new card, Good  -> 4h
+#   Apprentice 1 -> 2   (4h)    ->  learning step 4h
+#   Apprentice 2 -> 3   (8h)    ->  learning step 8h
+#   Apprentice 3 -> 4   (1d)    ->  learning step 1d
+#   Apprentice 4 -> Guru 1 (2d) ->  learning step 2d
+#   Guru 1 -> Guru 2    (7d)    ->  learning step 7d
+#   Guru 2 -> Master    (14d)   ->  learning step 14d
+#   Master -> Enlightened (30d) ->  graduating interval 30d
+#   Enlightened -> Burned (120d)->  30d x ease 4.0 = 120d
+#   Burned                      ->  next interval 120d x 4.0 = 480d (practically burned)
+#
+# A miss on Master/Enlightened: WaniKani drops two stages (Master -> Guru 1 = 7d,
+# Enlightened -> Guru 2 = 14d), i.e. about 12-23 % of the interval; Anki: relearning
+# step, then lapse_new_interval x old interval.
+# A miss while still in a learning step sends the card back to the first step
+# (WaniKani only drops one or two stages there - Anki is slightly stricter).
+# Press only Again (wrong) and Good (right); Hard/Easy have no WaniKani equivalent.
+# FSRS must be switched off, it ignores all of this.
+
+[preset]
+name = "WaniKani SRS"
+id = 1733917200002
+
+new_per_day = 30            # Anki counts cards; kanji and vocabulary have 2 cards (meaning + reading)
+reviews_per_day = 9999      # WaniKani has no review cap
+
+learning_steps = ["10m", "4h", "8h", "1d", "2d", "7d", "14d"]
+graduating_interval = 30    # days
+easy_interval = 30          # days
+starting_ease = 4.0
+relearning_steps = ["10m"]
+lapse_new_interval = 0.15
+minimum_interval = 1        # days
+maximum_interval = 36500    # days
+leech_threshold = 8
+leech_action = "tag"        # "tag" or "suspend" (WaniKani never suspends anything)
+
+# Display order. new_sort_order = "gathered" is what keeps the new cards in the
+# exact order of the level page, meaning card before reading card of each item.
+new_gather_order = "deck"       # deck | ascending | descending | random_notes | random_cards | deck_random_notes
+new_sort_order = "gathered"     # gathered | template | template_random | random_note | random
+new_review_mix = "after"         # mix | after | before  (reviews first, lessons after)
+bury_new_siblings = false       # meaning and reading of one item may appear on the same day
+bury_review_siblings = false
+bury_interday_siblings = false
