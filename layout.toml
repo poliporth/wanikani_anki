@@ -5,10 +5,13 @@
 # the same note type / preset and updates them instead of creating copies.
 
 # ---------------------------------------------------------------- note type --
+#
+# One card per item: you recall the reading and the meaning together, then flip and
+# check both on the back. (Radicals and kana-only words have a meaning only.)
 
 [notetype]
-name = "WaniKani item"
-id = 1733917200001
+name = "WaniKani recall"
+id = 1733917200003
 # The first field is the sort field and must never be empty, so it is Meaning.
 fields = ["Meaning", "Reading", "Characters", "Type", "URL", "Image", "Hint"]
 
@@ -53,66 +56,35 @@ css = '''
 .hint-kanji { display: block; font-size: .62em; letter-spacing: .12em; }
 .hint-note { display: block; margin-top: .5rem; font-size: .2em; line-height: 1.3; }
 
-/* Question strip: light = meaning, dark = reading (as in WaniKani reviews). */
-.ask { padding: .6rem 1rem; font-size: 1rem; font-weight: 600; }
-.ask-meaning { background: #e3e5e9; color: #1d1f23; }
-.ask-reading { background: #2b2d33; color: #f4f5f7; }
-.card.nightMode .ask-meaning, .card.night_mode .ask-meaning { background: #34363c; color: #f0f1f3; }
-.card.nightMode .ask-reading, .card.night_mode .ask-reading { background: #0f1012; }
-
-.ask-meaning::before { content: "Meaning"; }
-.ask-reading::before { content: "Reading"; }
-.Radical .ask-meaning::before { content: "Radical name"; }
-.Kanji .ask-meaning::before { content: "Kanji meaning"; }
-.Vocabulary .ask-meaning::before { content: "Vocabulary meaning"; }
-.Kanji .ask-reading::before { content: "Kanji reading"; }
-.Vocabulary .ask-reading::before { content: "Vocabulary reading"; }
+/* Question strip, WaniKani's colours: dark = reading, light = meaning.
+   Both halves are recalled before flipping; items without a reading get the light half only. */
+.asks { display: flex; }
+.ask { flex: 1; padding: .6rem 1rem; font-size: 1rem; font-weight: 600; }
+.ask-rm { background: #e3e5e9; color: #1d1f23; }
+.ask-rm::before { content: "Meaning / Reading"; }
+.Radical .ask-rm::before { content: "Radical name"; }
 
 .answer { margin-top: 1.6rem; }
-.primary { font-size: 2.1rem; font-weight: 600; line-height: 1.25; }
-.primary[lang="ja"] { font-size: 2.6rem; font-weight: 500; }
-.secondary { margin-top: .5rem; font-size: 1.25rem; opacity: .72; }
+.reading { font-size: 2.1rem; font-weight: 500; line-height: 1.25; }
+.meaning { margin-top: .3rem; font-size: 2.1rem; font-weight: 600; line-height: 1.25; }
 .source { display: inline-block; margin-top: 1.6rem; font-size: .85rem; color: inherit; opacity: .55; text-decoration: underline; }
 '''
 
 [[notetype.templates]]
-name = "Meaning"
+name = "Recall"
 front = '''
 <div class="wk {{Type}}">
   <div class="plate">
     <div class="glyph" lang="ja">{{#Characters}}{{Characters}}{{/Characters}}{{^Characters}}{{#Image}}{{Image}}{{/Image}}{{^Image}}{{Hint}}{{/Image}}{{/Characters}}</div>
-    <div class="ask ask-meaning"></div>
+    <div class="asks">{{#Meaning}}<div class="ask ask-rm"></div>{{/Meaning}}</div>
   </div>
 </div>
 '''
 back = '''
 {{FrontSide}}
 <div id="answer" class="answer">
-  <div class="primary">{{Meaning}}</div>
-  {{#Reading}}<div class="secondary" lang="ja">{{Reading}}</div>{{/Reading}}
-  <a class="source" href="{{URL}}">Open on WaniKani</a>
-</div>
-'''
-
-# Only generated when the Reading field is filled (kanji and vocabulary written
-# with kanji). Radicals and kana-only words get a Meaning card only, as on WaniKani.
-[[notetype.templates]]
-name = "Reading"
-front = '''
-{{#Reading}}
-<div class="wk {{Type}}">
-  <div class="plate">
-    <div class="glyph" lang="ja">{{Characters}}</div>
-    <div class="ask ask-reading"></div>
-  </div>
-</div>
-{{/Reading}}
-'''
-back = '''
-{{FrontSide}}
-<div id="answer" class="answer">
-  <div class="primary" lang="ja">{{Reading}}</div>
-  <div class="secondary">{{Meaning}}</div>
+  <div class="meaning">{{Meaning}}</div>
+  {{#Reading}}<div class="reading" lang="ja">{{Reading}}</div>{{/Reading}}
   <a class="source" href="{{URL}}">Open on WaniKani</a>
 </div>
 '''
@@ -142,7 +114,7 @@ back = '''
 name = "WaniKani SRS"
 id = 1733917200002
 
-new_per_day = 30            # Anki counts cards; kanji and vocabulary have 2 cards (meaning + reading)
+new_per_day = 20            # one card per item (reading and meaning are recalled together)
 reviews_per_day = 9999      # WaniKani has no review cap
 
 learning_steps = ["10m", "4h", "8h", "1d", "2d", "7d", "14d"]

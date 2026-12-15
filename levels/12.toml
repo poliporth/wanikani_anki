@@ -2,8 +2,8 @@
 # Source: https://www.wanikani.com/level/12 (page read on 2026-12-12)
 #
 # Every list below is in the order of the page. The build gives the new cards
-# exactly this order: radicals, then kanji, then vocabulary; meaning card before
-# reading card of each item. Move a line to change the study order.
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
 #
 # Per entry:  chars    the item as written on the page
 #             meaning  primary meaning on the page

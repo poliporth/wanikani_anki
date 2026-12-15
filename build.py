@@ -5,7 +5,8 @@
 
 Standard library only (Python 3.11+ for tomllib). The package is written in the
 classic collection.anki2 layout, which every current Anki imports. It carries:
-  * the "WaniKani item" note type (templates and CSS from layout.toml),
+  * the "WaniKani recall" note type (templates and CSS from layout.toml): one card per item,
+    reading and meaning are recalled together,
   * the "WaniKani SRS" deck preset (import it with "Import any deck presets"),
   * the notes, with new-card positions that follow the order of the level file.
 Ids and guids are stable, so re-importing a rebuilt file updates instead of duplicating.
@@ -183,7 +184,7 @@ def model_json(nt: dict, deck_id: int, now: int) -> dict:
                       "afmt": t["back"].strip() + "\n", "bqfmt": "", "bafmt": "",
                       "bfont": "", "bsize": 0, "did": None})
     # Legacy "req" block; current Anki recomputes it, old versions read it.
-    req = [[0, "any", ords("Characters", "Image", "Hint")], [1, "all", ords("Characters", "Reading")]]
+    req = [[0, "any", ords("Characters", "Image", "Hint")]]
     return {
         "css": nt["css"].strip() + "\n", "did": deck_id, "flds": fields, "id": str(nt["id"]),
         "latexPost": LATEX_POST, "latexPre": LATEX_PRE, "latexsvg": False, "mod": now,
@@ -240,7 +241,7 @@ def load_items(level: dict, base: Path, media: list[Path]) -> list[dict]:
 
 # -------------------------------------------------------------------- build --
 
-def build(level_path: Path, common_path: Path, out_path: Path) -> list[tuple[str, str, str]]:
+def build(level_path: Path, common_path: Path, out_path: Path) -> list[tuple[str, str]]:
     common = tomllib.loads(common_path.read_text("utf-8"))
     level = tomllib.loads(level_path.read_text("utf-8"))
     nt, preset, deck = common["notetype"], common["preset"], level["deck"]
@@ -274,7 +275,7 @@ def build(level_path: Path, common_path: Path, out_path: Path) -> list[tuple[str
             "newSpread": 0, "nextPos": len(items) + 1, "sortBackwards": False,
             "sortType": "noteFld", "timeLim": 0}
 
-    study_order: list[tuple[str, str, str]] = []
+    study_order: list[tuple[str, str]] = []
     with tempfile.TemporaryDirectory() as tmp:
         db_path = Path(tmp) / "collection.anki2"
         con = sqlite3.connect(db_path)
@@ -298,17 +299,14 @@ def build(level_path: Path, common_path: Path, out_path: Path) -> list[tuple[str
             nid = next(ids)
             tags = tag_str + it["kind"].lower() + " "
             con.execute("INSERT INTO notes VALUES(?,?,?,?,?,?,?,?,?,?,?)",
-                        (nid, make_guid("wanikani:" + it["url"]), nt["id"], now, -1, tags,
+                        (nid, make_guid("wanikani-recall:" + it["url"]), nt["id"], now, -1, tags,
                          "\x1f".join(flds), first, field_checksum(first), 0, ""))
-            n_cards = 2 if it["reading"] else 1
-            for ord_ in range(n_cards):
-                # due = position of the item in the level file; siblings share it,
-                # Anki then orders them by template (meaning first).
-                con.execute("INSERT INTO cards VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                            (next(ids), nid, deck_id, ord_, now, -1, 0, 0, position,
-                             0, 0, 0, 0, 0, 0, 0, 0, ""))
-                study_order.append((it["kind"], it["chars"] or it["meaning"],
-                                    ("meaning", "reading")[ord_]))
+            # One card per item. due = position of the item in the level file,
+            # so Anki shows the new cards in exactly that order.
+            con.execute("INSERT INTO cards VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                        (next(ids), nid, deck_id, 0, now, -1, 0, 0, position,
+                         0, 0, 0, 0, 0, 0, 0, 0, ""))
+            study_order.append((it["kind"], it["chars"] or it["meaning"]))
         con.commit()
         con.close()
 
@@ -321,20 +319,20 @@ def build(level_path: Path, common_path: Path, out_path: Path) -> list[tuple[str
     return study_order
 
 
-def verify(apkg: Path, expected: list[tuple[str, str, str]]) -> None:
+def verify(apkg: Path, expected: list[tuple[str, str]]) -> None:
     """Read the package back and confirm the study order matches the level file."""
     with tempfile.TemporaryDirectory() as tmp:
         with zipfile.ZipFile(apkg) as z:
             z.extract("collection.anki2", tmp)
         con = sqlite3.connect(Path(tmp) / "collection.anki2")
         rows = con.execute(
-            "SELECT n.flds, c.ord FROM cards c JOIN notes n ON n.id = c.nid "
+            "SELECT n.flds FROM cards c JOIN notes n ON n.id = c.nid "
             "ORDER BY c.due, c.ord").fetchall()
         con.close()
     got = []
-    for flds, ord_ in rows:
+    for (flds,) in rows:
         f = flds.split("\x1f")
-        got.append((f[3], html.unescape(f[2]) or html.unescape(f[0]), ("meaning", "reading")[ord_]))
+        got.append((f[3], html.unescape(f[2]) or html.unescape(f[0])))
     if got != expected:
         die("card order in the package differs from the level file (this is a bug)")
 
@@ -457,13 +455,13 @@ def main() -> None:
     verify(out, order)
     addon = write_scheduler(tomllib.loads(a.common.read_text("utf-8")), out.parent)
 
-    counts = {k: sum(1 for x in order if x[0] == k and x[2] == "meaning") for k in ("Radical", "Kanji", "Vocabulary")}
+    counts = {k: sum(1 for x in order if x[0] == k) for k in ("Radical", "Kanji", "Vocabulary")}
     print(f"wrote {out}")
     print(f"  items: {counts['Radical']} radicals, {counts['Kanji']} kanji, {counts['Vocabulary']} vocabulary"
           f"  ->  {len(order)} cards")
     print("  first cards in study order:")
-    for kind, text, side in order[:6]:
-        print(f"    {kind:<10} {text}  ({side})")
+    for kind, text in order[:6]:
+        print(f"    {kind:<10} {text}")
     print(f"wrote {addon}/  (Anki add-on with the stage scheduler; copy it into Anki's addons21 folder)")
 
 
