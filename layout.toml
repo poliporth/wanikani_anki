@@ -119,24 +119,23 @@ back = '''
 
 # ------------------------------------------------------------------- preset --
 #
-# WaniKani (levels 3+)          ->  Anki
-#   lesson -> Apprentice 1      ->  new card, Good  -> 4h
-#   Apprentice 1 -> 2   (4h)    ->  learning step 4h
-#   Apprentice 2 -> 3   (8h)    ->  learning step 8h
-#   Apprentice 3 -> 4   (1d)    ->  learning step 1d
-#   Apprentice 4 -> Guru 1 (2d) ->  learning step 2d
-#   Guru 1 -> Guru 2    (7d)    ->  learning step 7d
-#   Guru 2 -> Master    (14d)   ->  learning step 14d
-#   Master -> Enlightened (30d) ->  graduating interval 30d
-#   Enlightened -> Burned (120d)->  30d x ease 4.0 = 120d
-#   Burned                      ->  next interval 120d x 4.0 = 480d (practically burned)
+# The stage ladder of WaniKani (levels 3+) is encoded in learning_steps:
+#   lesson quiz     10m   (repeats until you press 3 or 4)
+#   Apprentice 1    4h
+#   Apprentice 2    8h
+#   Apprentice 3    1d
+#   Apprentice 4    2d
+#   Guru 1          7d
+#   Guru 2          14d
+#   Master          graduating_interval (30d)
+#   Enlightened     [stages] enlightened_interval (120d)
+#   Burned          maximum_interval (practically never again)
 #
-# A miss on Master/Enlightened: WaniKani drops two stages (Master -> Guru 1 = 7d,
-# Enlightened -> Guru 2 = 14d), i.e. about 12-23 % of the interval; Anki: relearning
-# step, then lapse_new_interval x old interval.
-# A miss while still in a learning step sends the card back to the first step
-# (WaniKani only drops one or two stages there - Anki is slightly stricter).
-# Press only Again (wrong) and Good (right); Hard/Easy have no WaniKani equivalent.
+# How a card moves along the ladder is decided by the stage scheduler (see [stages]
+# below and the wk_stages add-on): buttons 1 and 2 drop it one stage, buttons 3 and 4
+# raise it one stage. This preset holds what a scheduler script cannot do: daily limits,
+# display order, bury options, and a fallback (plain Anki rules on the same ladder: Again
+# resets the card, ease 4.0 turns 30d into 120d) for when the script is not active.
 # FSRS must be switched off, it ignores all of this.
 
 [preset]
@@ -165,3 +164,15 @@ new_review_mix = "after"         # mix | after | before  (reviews first, lessons
 bury_new_siblings = false       # meaning and reading of one item may appear on the same day
 bury_review_siblings = false
 bury_interday_siblings = false
+
+# ------------------------------------------------------------------- stages --
+#
+# Settings of the stage scheduler. build.py turns them, together with the ladder
+# above, into wk_stages/scheduler.js plus a tiny add-on that puts the script into Anki's
+# Custom Scheduling box. The script only touches decks whose name matches `scope`.
+
+[stages]
+scope = "WaniKani"            # decks "WaniKani" and "WaniKani::..."
+enlightened_interval = 120    # days (Master = graduating_interval, Burned = maximum_interval)
+down = 1                      # stages lost on button 1 or 2 (WaniKani itself drops 2 from Guru up)
+up = 1                        # stages gained on button 3 or 4
