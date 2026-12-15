@@ -1,1 +1,1 @@
-![kanji](screenshots/kanji.png)
+![kanji](screenshots/radical.png)
