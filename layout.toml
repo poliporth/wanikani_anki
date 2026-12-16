@@ -91,12 +91,14 @@ back = '''
 
 # ------------------------------------------------------------------- preset --
 #
-# The stage ladder of WaniKani (levels 3+) is encoded in learning_steps:
+# The stage ladder (WaniKani's levels 3+ ladder with an extra 2h first step) is encoded
+# in learning_steps:
 #   lesson quiz     10m   (repeats until you press 3 or 4)
-#   Apprentice 1    4h
-#   Apprentice 2    8h
-#   Apprentice 3    1d
-#   Apprentice 4    2d
+#   Apprentice 1    2h
+#   Apprentice 2    4h
+#   Apprentice 3    8h
+#   Apprentice 4    1d
+#   Apprentice 5    2d
 #   Guru 1          7d
 #   Guru 2          14d
 #   Master          graduating_interval (30d)
@@ -117,7 +119,7 @@ id = 1733917200002
 new_per_day = 20            # one card per item (reading and meaning are recalled together)
 reviews_per_day = 9999      # WaniKani has no review cap
 
-learning_steps = ["10m", "4h", "8h", "1d", "2d", "7d", "14d"]
+learning_steps = ["10m", "2h", "4h", "8h", "1d", "2d", "7d", "14d"]
 graduating_interval = 30    # days
 easy_interval = 30          # days
 starting_ease = 4.0
@@ -129,7 +131,7 @@ leech_threshold = 8
 leech_action = "tag"        # "tag" or "suspend" (WaniKani never suspends anything)
 
 # Display order. new_sort_order = "gathered" is what keeps the new cards in the
-# exact order of the level page, meaning card before reading card of each item.
+# exact order of the level page.
 new_gather_order = "deck"       # deck | ascending | descending | random_notes | random_cards | deck_random_notes
 new_sort_order = "gathered"     # gathered | template | template_random | random_note | random
 new_review_mix = "after"         # mix | after | before  (reviews first, lessons after)
@@ -140,11 +142,18 @@ bury_interday_siblings = false
 # ------------------------------------------------------------------- stages --
 #
 # Settings of the stage scheduler. build.py turns them, together with the ladder
-# above, into wk_stages/scheduler.js plus a tiny add-on that puts the script into Anki's
-# Custom Scheduling box. The script only touches decks whose name matches `scope`.
+# above, into the wk_stages add-on: it installs scheduler.js into Anki's Custom Scheduling
+# box and tags every WaniKani note with its current stage (shown and sortable in the
+# Browser). Only decks whose name matches `scope` are touched.
 
 [stages]
 scope = "WaniKani"            # decks "WaniKani" and "WaniKani::..."
 enlightened_interval = 120    # days (Master = graduating_interval, Burned = maximum_interval)
 down = 1                      # stages lost on button 1 or 2 (WaniKani itself drops 2 from Guru up)
 up = 1                        # stages gained on button 3 or 4
+
+# One name per stage, in order: the lesson quiz, every learning step, then Master,
+# Enlightened and Burned (so learning_steps + 3 names). The add-on turns them into the
+# Browser tags 00-lesson, 01-apprentice-1, ... 10-burned (00-new for cards not started).
+names = ["Lesson", "Apprentice 1", "Apprentice 2", "Apprentice 3", "Apprentice 4", "Apprentice 5",
+         "Guru 1", "Guru 2", "Master", "Enlightened", "Burned"]
