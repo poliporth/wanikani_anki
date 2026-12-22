@@ -1,0 +1,162 @@
+# WaniKani level 56 -> Anki
+# Source: https://www.wanikani.com/level/56 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 56"
+description = "WaniKani level 56: 0 radicals, 35 kanji, 95 vocabulary. Source: https://www.wanikani.com/level/56"
+tags = ["wanikani", "wk-level-56"]
+output = "wk_level_56.apkg"
+
+[items]
+
+radicals = [
+]
+
+kanji = [
+  { chars = "匠", reading = "しょう", meaning = "Artisan" },
+  { chars = "拍", reading = "はく", meaning = "Beat" },
+  { chars = "縛", reading = "ばく", meaning = "Bind" },
+  { chars = "飽", reading = "ほう", meaning = "Bored" },
+  { chars = "柴", reading = "しば", meaning = "Brushwood" },
+  { chars = "蝶", reading = "ちょう", meaning = "Butterfly" },
+  { chars = "弦", reading = "げん", meaning = "Chord" },
+  { chars = "凛", reading = "りん", meaning = "Cold" },
+  { chars = "庸", reading = "よう", meaning = "Commonplace" },
+  { chars = "錯", reading = "さく", meaning = "Confused" },
+  { chars = "轄", reading = "かつ", meaning = "Control" },
+  { chars = "悦", reading = "えつ", meaning = "Delight" },
+  { chars = "窮", reading = "きゅう", meaning = "Destitute" },
+  { chars = "嘉", reading = "か", meaning = "Esteem" },
+  { chars = "弊", reading = "へい", meaning = "Evil" },
+  { chars = "遥", reading = "はる", meaning = "Far Off" },
+  { chars = "洪", reading = "こう", meaning = "Flood" },
+  { chars = "紳", reading = "しん", meaning = "Gentleman" },
+  { chars = "呉", reading = "ご", meaning = "Give" },
+  { chars = "穀", reading = "こく", meaning = "Grain" },
+  { chars = "摂", reading = "せつ", meaning = "In Addition" },
+  { chars = "寂", reading = "じゃく", meaning = "Lonely" },
+  { chars = "宰", reading = "さい", meaning = "Manager" },
+  { chars = "陵", reading = "りょう", meaning = "Mausoleum" },
+  { chars = "凡", reading = "ぼん", meaning = "Mediocre" },
+  { chars = "尉", reading = "い", meaning = "Military Officer" },
+  { chars = "靖", reading = "やす", meaning = "Peaceful" },
+  { chars = "恭", reading = "うやうや", meaning = "Respect" },
+  { chars = "縫", reading = "ほう", meaning = "Sew" },
+  { chars = "舶", reading = "はく", meaning = "Ship" },
+  { chars = "搾", reading = "さく", meaning = "Squeeze" },
+  { chars = "猶", reading = "ゆう", meaning = "Still" },
+  { chars = "窒", reading = "ちつ", meaning = "Suffocate" },
+  { chars = "碑", reading = "ひ", meaning = "Tombstone" },
+  { chars = "智", reading = "ち", meaning = "Wisdom" },
+]
+
+# "\u301C" is the wave dash used on the page (written as an escape so that it
+# cannot be confused with the full-width tilde).
+vocabulary = [
+  { chars = "尚更", reading = "なおさら", meaning = "All The More" },
+  { chars = "尚且つ", reading = "なおかつ", meaning = "And Yet" },
+  { chars = "拍手", reading = "はくしゅ", meaning = "Applause" },
+  { chars = "匠", reading = "たくみ", meaning = "Artisan" },
+  { chars = "嘉日", reading = "かじつ", meaning = "Auspicious Day" },
+  { chars = "呉越同舟", reading = "ごえつどうしゅう", meaning = "Bitter Enemies In The Same Boat" },
+  { chars = "蝶々", reading = "ちょうちょう", meaning = "Butterfly" },
+  { chars = "蝶", reading = "ちょう", meaning = "Butterfly" },
+  { chars = "大尉", reading = "たいい", meaning = "Captain" },
+  { chars = "摂氏", reading = "せっし", meaning = "Centigrade" },
+  { chars = "平凡", reading = "へいぼん", meaning = "Common" },
+  { chars = "錯乱", reading = "さくらん", meaning = "Confusion" },
+  { chars = "\u301C拍", reading = "はく", meaning = "Counter For Beats" },
+  { chars = "満悦", reading = "まんえつ", meaning = "Delight" },
+  { chars = "意匠", reading = "いしょう", meaning = "Design" },
+  { chars = "窮地", reading = "きゅうち", meaning = "Dilemma" },
+  { chars = "直轄", reading = "ちょっかつ", meaning = "Direct Control" },
+  { chars = "窮状", reading = "きゅうじょう", meaning = "Distress" },
+  { chars = "呉服", reading = "ごふく", meaning = "Draperies" },
+  { chars = "神髄", reading = "しんずい", meaning = "Essence" },
+  { chars = "弊害", reading = "へいがい", meaning = "Evil Effect" },
+  { chars = "疲弊", reading = "ひへい", meaning = "Exhaustion" },
+  { chars = "搾取", reading = "さくしゅ", meaning = "Exploitation" },
+  { chars = "猶予", reading = "ゆうよ", meaning = "Extension" },
+  { chars = "遥か", reading = "はるか", meaning = "Far Away" },
+  { chars = "怠い", reading = "だるい", meaning = "Feeling Sluggish" },
+  { chars = "柴", reading = "しば", meaning = "Firewood" },
+  { chars = "中尉", reading = "ちゅうい", meaning = "First Lieutenant" },
+  { chars = "洪水", reading = "こうずい", meaning = "Flood" },
+  { chars = "愚か", reading = "おろか", meaning = "Foolish" },
+  { chars = "凛々しい", reading = "りりしい", meaning = "Gallant" },
+  { chars = "紳士", reading = "しんし", meaning = "Gentleman" },
+  { chars = "穀物", reading = "こくもつ", meaning = "Grain" },
+  { chars = "穀類", reading = "こくるい", meaning = "Grains" },
+  { chars = "墓碑", reading = "ぼひ", meaning = "Gravestone" },
+  { chars = "丘陵", reading = "きゅうりょう", meaning = "Hill" },
+  { chars = "錯覚", reading = "さっかく", meaning = "Illusion" },
+  { chars = "舶来", reading = "はくらい", meaning = "Imported" },
+  { chars = "碑文", reading = "ひぶん", meaning = "Inscription" },
+  { chars = "摂取", reading = "せっしゅ", meaning = "Intake" },
+  { chars = "管轄", reading = "かんかつ", meaning = "Jurisdiction" },
+  { chars = "所轄", reading = "しょかつ", meaning = "Jurisdiction" },
+  { chars = "摂理", reading = "せつり", meaning = "Laws" },
+  { chars = "怠け者", reading = "なまけもの", meaning = "Lazy Person" },
+  { chars = "寂しい", reading = "さびしい", meaning = "Lonely" },
+  { chars = "巨匠", reading = "きょしょう", meaning = "Master" },
+  { chars = "師匠", reading = "ししょう", meaning = "Master" },
+  { chars = "凡庸", reading = "ぼんよう", meaning = "Mediocre" },
+  { chars = "搾乳", reading = "さくにゅう", meaning = "Milking" },
+  { chars = "錯誤", reading = "さくご", meaning = "Mistake" },
+  { chars = "交錯", reading = "こうさく", meaning = "Mixture" },
+  { chars = "記念碑", reading = "きねんひ", meaning = "Monument" },
+  { chars = "那智の滝", reading = "なちのたき", meaning = "Nachi Falls" },
+  { chars = "疎か", reading = "おろそか", meaning = "Neglect" },
+  { chars = "窒素", reading = "ちっそ", meaning = "Nitrogen" },
+  { chars = "方向音痴", reading = "ほうこうおんち", meaning = "No Sense Of Direction" },
+  { chars = "歴然", reading = "れきぜん", meaning = "Obvious" },
+  { chars = "庶民的", reading = "しょみんてき", meaning = "Ordinary" },
+  { chars = "凡人", reading = "ぼんじん", meaning = "Ordinary Person" },
+  { chars = "弊社", reading = "へいしゃ", meaning = "Our Company" },
+  { chars = "倒錯", reading = "とうさく", meaning = "Perversion" },
+  { chars = "歌謡曲", reading = "かようきょく", meaning = "Popular Song" },
+  { chars = "困窮", reading = "こんきゅう", meaning = "Poverty" },
+  { chars = "窮乏", reading = "きゅうぼう", meaning = "Poverty" },
+  { chars = "宰相", reading = "さいしょう", meaning = "Prime Minister" },
+  { chars = "非凡", reading = "ひぼん", meaning = "Prodigy" },
+  { chars = "脈拍", reading = "みゃくはく", meaning = "Pulse" },
+  { chars = "恭しい", reading = "うやうやしい", meaning = "Respectful" },
+  { chars = "束縛", reading = "そくばく", meaning = "Restraint" },
+  { chars = "米穀", reading = "べいこく", meaning = "Rice" },
+  { chars = "飽食", reading = "ほうしょく", meaning = "Satiation" },
+  { chars = "飽和", reading = "ほうわ", meaning = "Saturation" },
+  { chars = "少尉", reading = "しょうい", meaning = "Second Lieutenant" },
+  { chars = "縫製", reading = "ほうせい", meaning = "Sewing" },
+  { chars = "裁縫", reading = "さいほう", meaning = "Sewing" },
+  { chars = "断崖", reading = "だんがい", meaning = "Sheer Cliff" },
+  { chars = "柴犬", reading = "しばいぬ", meaning = "Shiba Inu" },
+  { chars = "船舶", reading = "せんぱく", meaning = "Ship" },
+  { chars = "静寂", reading = "せいじゃく", meaning = "Silence" },
+  { chars = "石碑", reading = "せきひ", meaning = "Stone Monument" },
+  { chars = "弦", reading = "げん", meaning = "String" },
+  { chars = "弦楽", reading = "げんがく", meaning = "String Music" },
+  { chars = "窒息", reading = "ちっそく", meaning = "Suffocation" },
+  { chars = "自決", reading = "じけつ", meaning = "Suicide" },
+  { chars = "主宰", reading = "しゅさい", meaning = "Supervision" },
+  { chars = "窮屈", reading = "きゅうくつ", meaning = "Tight" },
+  { chars = "呆れる", reading = "あきれる", meaning = "To Be Amazed" },
+  { chars = "飽きる", reading = "あきる", meaning = "To Get Tired Of" },
+  { chars = "縫う", reading = "ぬう", meaning = "To Sew" },
+  { chars = "搾る", reading = "しぼる", meaning = "To Squeeze" },
+  { chars = "逸れる", reading = "それる", meaning = "To Stray" },
+  { chars = "縛る", reading = "しばる", meaning = "To Tie" },
+  { chars = "智", reading = "ち", meaning = "Wisdom" },
+  { chars = "無報酬", reading = "むほうしゅう", meaning = "Without Pay" },
+  { chars = "靖国神社", reading = "やすくにじんじゃ", meaning = "Yasukuni Shrine" },
+]

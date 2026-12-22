@@ -1,5 +1,5 @@
 # WaniKani level 12 -> Anki
-# Source: https://www.wanikani.com/level/12 (page read on 2026-12-12)
+# Source: https://www.wanikani.com/level/12 (page read on 2026-12-22)
 #
 # Every list below is in the order of the page. The build gives the new cards
 # exactly this order: radicals, then kanji, then vocabulary, one card per item
@@ -14,7 +14,6 @@
 
 [deck]
 name = "WaniKani::Level 12"
-id = 1733917212012
 description = "WaniKani level 12: 12 radicals, 40 kanji, 149 vocabulary. Source: https://www.wanikani.com/level/12"
 tags = ["wanikani", "wk-level-12"]
 output = "wk_level_12.apkg"
@@ -30,7 +29,7 @@ radicals = [
   { chars = "免", meaning = "Excuse" },
   { chars = "示", meaning = "Jackhammer" },
   { chars = "求", meaning = "Request" },
-  { meaning = "Tofu", found_in = ["旅", "派", "脈", "衆"] },
+  { meaning = "Tofu", found_in = ["旅", "派", "衆", "脈"] },
   { chars = "共", meaning = "Together" },
   { chars = "廴", meaning = "Yoga" },
   { chars = "弟", meaning = "Younger Brother" },
@@ -79,7 +78,8 @@ kanji = [
   { chars = "着", reading = "ちゃく", meaning = "Wear" },
 ]
 
-# "\u301C" is the wave dash used on the page for the two counter entries.
+# "\u301C" is the wave dash used on the page (written as an escape so that it
+# cannot be confused with the full-width tilde).
 vocabulary = [
   { chars = "行動", reading = "こうどう", meaning = "Action" },
   { chars = "活動", reading = "かつどう", meaning = "Activity" },

@@ -1,0 +1,110 @@
+# WaniKani level 1 -> Anki
+# Source: https://www.wanikani.com/level/1 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 01"
+description = "WaniKani level 1: 25 radicals, 18 kanji, 37 vocabulary. Source: https://www.wanikani.com/level/1"
+tags = ["wanikani", "wk-level-01"]
+output = "wk_level_01.apkg"
+
+[items]
+
+radicals = [
+  { chars = "亅", meaning = "Barb" },
+  { chars = "大", meaning = "Big" },
+  { chars = "工", meaning = "Construction" },
+  { chars = "十", meaning = "Cross" },
+  { chars = "丶", meaning = "Drop" },
+  { chars = "入", meaning = "Enter" },
+  { chars = "ハ", meaning = "Fins" },
+  { chars = "一", meaning = "Ground" },
+  { chars = "𠂉", meaning = "Gun" },
+  { chars = "亠", meaning = "Lid" },
+  { chars = "山", meaning = "Mountain" },
+  { chars = "口", meaning = "Mouth" },
+  { chars = "九", meaning = "Nine" },
+  { chars = "人", meaning = "Person" },
+  { chars = "力", meaning = "Power" },
+  { chars = "勹", meaning = "Prison" },
+  { chars = "川", meaning = "River" },
+  { chars = "七", meaning = "Seven" },
+  { chars = "丿", meaning = "Slide" },
+  { chars = "丨", meaning = "Stick" },
+  { chars = "日", meaning = "Sun" },
+  { chars = "ト", meaning = "Toe" },
+  { chars = "木", meaning = "Tree" },
+  { chars = "二", meaning = "Two" },
+  { chars = "女", meaning = "Woman" },
+]
+
+kanji = [
+  { chars = "上", reading = "じょう", meaning = "Above" },
+  { chars = "下", reading = "か", meaning = "Below" },
+  { chars = "大", reading = "たい", meaning = "Big" },
+  { chars = "工", reading = "こう", meaning = "Construction" },
+  { chars = "八", reading = "はち", meaning = "Eight" },
+  { chars = "入", reading = "にゅう", meaning = "Enter" },
+  { chars = "山", reading = "さん", meaning = "Mountain" },
+  { chars = "口", reading = "こう", meaning = "Mouth" },
+  { chars = "九", reading = "く", meaning = "Nine" },
+  { chars = "一", reading = "いち", meaning = "One" },
+  { chars = "人", reading = "にん", meaning = "Person" },
+  { chars = "力", reading = "りょく", meaning = "Power" },
+  { chars = "川", reading = "かわ", meaning = "River" },
+  { chars = "七", reading = "しち", meaning = "Seven" },
+  { chars = "十", reading = "じゅう", meaning = "Ten" },
+  { chars = "三", reading = "さん", meaning = "Three" },
+  { chars = "二", reading = "に", meaning = "Two" },
+  { chars = "女", reading = "じょ", meaning = "Woman" },
+]
+
+vocabulary = [
+  { chars = "上", reading = "うえ", meaning = "Above" },
+  { chars = "大人", reading = "おとな", meaning = "Adult" },
+  { chars = "一人", reading = "ひとり", meaning = "Alone" },
+  { chars = "人工", reading = "じんこう", meaning = "Artificial" },
+  { chars = "下", reading = "した", meaning = "Below" },
+  { chars = "大きい", reading = "おおきい", meaning = "Big" },
+  { chars = "八", reading = "はち", meaning = "Eight" },
+  { chars = "八つ", reading = "やっつ", meaning = "Eight Things" },
+  { chars = "入り口", reading = "いりぐち", meaning = "Entrance" },
+  { chars = "大した", reading = "たいした", meaning = "Great" },
+  { chars = "山", reading = "やま", meaning = "Mountain" },
+  { chars = "口", reading = "くち", meaning = "Mouth" },
+  { chars = "ふじ山", reading = "ふじさん", meaning = "Mt Fuji" },
+  { chars = "九", reading = "きゅう", meaning = "Nine" },
+  { chars = "九つ", reading = "ここのつ", meaning = "Nine Things" },
+  { chars = "一", reading = "いち", meaning = "One" },
+  { chars = "一つ", reading = "ひとつ", meaning = "One Thing" },
+  { chars = "人", reading = "ひと", meaning = "Person" },
+  { chars = "下さい", reading = "ください", meaning = "Please Give Me" },
+  { chars = "人口", reading = "じんこう", meaning = "Population" },
+  { chars = "力", reading = "ちから", meaning = "Power" },
+  { chars = "川", reading = "かわ", meaning = "River" },
+  { chars = "七", reading = "なな", meaning = "Seven" },
+  { chars = "七つ", reading = "ななつ", meaning = "Seven Things" },
+  { chars = "大きさ", reading = "おおきさ", meaning = "Size" },
+  { chars = "十", reading = "じゅう", meaning = "Ten" },
+  { chars = "三", reading = "さん", meaning = "Three" },
+  { chars = "三人", reading = "さんにん", meaning = "Three People" },
+  { chars = "三つ", reading = "みっつ", meaning = "Three Things" },
+  { chars = "入る", reading = "はいる", meaning = "To Enter" },
+  { chars = "上げる", reading = "あげる", meaning = "To Lift Something" },
+  { chars = "下げる", reading = "さげる", meaning = "To Lower Something" },
+  { chars = "二", reading = "に", meaning = "Two" },
+  { chars = "二人", reading = "ふたり", meaning = "Two People" },
+  { chars = "二つ", reading = "ふたつ", meaning = "Two Things" },
+  { chars = "力いっぱい", reading = "ちからいっぱい", meaning = "With All One's Strength" },
+  { chars = "女", reading = "おんな", meaning = "Woman" },
+]

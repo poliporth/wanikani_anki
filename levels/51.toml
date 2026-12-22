@@ -1,0 +1,155 @@
+# WaniKani level 51 -> Anki
+# Source: https://www.wanikani.com/level/51 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 51"
+description = "WaniKani level 51: 0 radicals, 34 kanji, 89 vocabulary. Source: https://www.wanikani.com/level/51"
+tags = ["wanikani", "wk-level-51"]
+output = "wk_level_51.apkg"
+
+[items]
+
+radicals = [
+]
+
+kanji = [
+  { chars = "又", reading = "また", meaning = "Again" },
+  { chars = "肯", reading = "こう", meaning = "Agreement" },
+  { chars = "浦", reading = "うら", meaning = "Bay" },
+  { chars = "沸", reading = "ふつ", meaning = "Boil" },
+  { chars = "瓶", reading = "びん", meaning = "Bottle" },
+  { chars = "召", reading = "しょう", meaning = "Call" },
+  { chars = "貞", reading = "てい", meaning = "Chastity" },
+  { chars = "亮", reading = "りょう", meaning = "Clear" },
+  { chars = "襟", reading = "えり", meaning = "Collar" },
+  { chars = "隅", reading = "すみ", meaning = "Corner" },
+  { chars = "郡", reading = "ぐん", meaning = "County" },
+  { chars = "燥", reading = "そう", meaning = "Dry Up" },
+  { chars = "釈", reading = "しゃく", meaning = "Explanation" },
+  { chars = "脂", reading = "し", meaning = "Fat" },
+  { chars = "肪", reading = "ぼう", meaning = "Fat" },
+  { chars = "偉", reading = "い", meaning = "Greatness" },
+  { chars = "蓮", reading = "れん", meaning = "Lotus" },
+  { chars = "慈", reading = "じ", meaning = "Mercy" },
+  { chars = "塚", reading = "つか", meaning = "Mound" },
+  { chars = "耕", reading = "こう", meaning = "Plow" },
+  { chars = "媛", reading = "ひめ", meaning = "Princess" },
+  { chars = "挟", reading = "はさ", meaning = "Put Between" },
+  { chars = "邸", reading = "てい", meaning = "Residence" },
+  { chars = "喚", reading = "かん", meaning = "Scream" },
+  { chars = "苗", reading = "みょう", meaning = "Seedling" },
+  { chars = "隻", reading = "せき", meaning = "Ship Counter" },
+  { chars = "膚", reading = "ふ", meaning = "Skin" },
+  { chars = "軟", reading = "なん", meaning = "Soft" },
+  { chars = "郊", reading = "こう", meaning = "Suburbs" },
+  { chars = "頂", reading = "ちょう", meaning = "Summit" },
+  { chars = "濯", reading = "たく", meaning = "Wash" },
+  { chars = "渦", reading = "か", meaning = "Whirlpool" },
+  { chars = "聡", reading = "そう", meaning = "Wise" },
+  { chars = "枯", reading = "こ", meaning = "Wither" },
+]
+
+# "\u301C" is the wave dash used on the page (written as an escape so that it
+# cannot be confused with the full-width tilde).
+vocabulary = [
+  { chars = "慈愛", reading = "じあい", meaning = "Affection" },
+  { chars = "肯定", reading = "こうてい", meaning = "Affirmation" },
+  { chars = "又", reading = "また", meaning = "Again" },
+  { chars = "耕地", reading = "こうち", meaning = "Arable Land" },
+  { chars = "喚起", reading = "かんき", meaning = "Awaken" },
+  { chars = "浦", reading = "うら", meaning = "Bay" },
+  { chars = "血族", reading = "けつぞく", meaning = "Blood Relative" },
+  { chars = "沸点", reading = "ふってん", meaning = "Boiling Point" },
+  { chars = "瓶", reading = "びん", meaning = "Bottle" },
+  { chars = "瓶詰", reading = "びんづめ", meaning = "Bottling" },
+  { chars = "勘定", reading = "かんじょう", meaning = "Calculation" },
+  { chars = "慈善", reading = "じぜん", meaning = "Charity" },
+  { chars = "貞操", reading = "ていそう", meaning = "Chastity" },
+  { chars = "貞節", reading = "ていせつ", meaning = "Chastity" },
+  { chars = "襟", reading = "えり", meaning = "Collar" },
+  { chars = "慈悲", reading = "じひ", meaning = "Compassion" },
+  { chars = "隅", reading = "すみ", meaning = "Corner" },
+  { chars = "片隅", reading = "かたすみ", meaning = "Corner" },
+  { chars = "耕作", reading = "こうさく", meaning = "Cultivation" },
+  { chars = "洗濯粉", reading = "せんたくこ", meaning = "Detergent" },
+  { chars = "郡", reading = "ぐん", meaning = "District" },
+  { chars = "洗濯屋", reading = "せんたくや", meaning = "Dry Cleaners" },
+  { chars = "枯渇", reading = "こかつ", meaning = "Drying Up" },
+  { chars = "乾燥", reading = "かんそう", meaning = "Dryness" },
+  { chars = "愛媛県", reading = "えひめけん", meaning = "Ehime Prefecture" },
+  { chars = "空き瓶", reading = "あきびん", meaning = "Empty Bottle" },
+  { chars = "従業", reading = "じゅうぎょう", meaning = "Engaging In Work" },
+  { chars = "解釈", reading = "かいしゃく", meaning = "Explanation" },
+  { chars = "釈明", reading = "しゃくめい", meaning = "Explanation" },
+  { chars = "農耕", reading = "のうこう", meaning = "Farming" },
+  { chars = "脂肪", reading = "しぼう", meaning = "Fat" },
+  { chars = "蛇口", reading = "じゃぐち", meaning = "Faucet" },
+  { chars = "柔軟", reading = "じゅうなん", meaning = "Flexible" },
+  { chars = "四隅", reading = "よすみ", meaning = "Four Corners" },
+  { chars = "偉い", reading = "えらい", meaning = "Great" },
+  { chars = "偉大", reading = "いだい", meaning = "Greatness" },
+  { chars = "偉人", reading = "いじん", meaning = "Great Person" },
+  { chars = "邸内", reading = "ていない", meaning = "Grounds" },
+  { chars = "軟禁", reading = "なんきん", meaning = "House Arrest" },
+  { chars = "慌ただしい", reading = "あわただしい", meaning = "Hurried" },
+  { chars = "焦燥", reading = "しょうそう", meaning = "Impatience" },
+  { chars = "内因", reading = "ないいん", meaning = "Internal Cause" },
+  { chars = "法規", reading = "ほうき", meaning = "Laws" },
+  { chars = "蓮", reading = "はす", meaning = "Lotus" },
+  { chars = "蓮花", reading = "れんげ", meaning = "Lotus Flower" },
+  { chars = "邸宅", reading = "ていたく", meaning = "Mansion" },
+  { chars = "潤い", reading = "うるおい", meaning = "Moisture" },
+  { chars = "火炎瓶", reading = "かえんびん", meaning = "Molotov Cocktail" },
+  { chars = "塚", reading = "つか", meaning = "Mound" },
+  { chars = "会釈", reading = "えしゃく", meaning = "Nod" },
+  { chars = "隅々", reading = "すみずみ", meaning = "Nooks" },
+  { chars = "注釈", reading = "ちゅうしゃく", meaning = "Notes" },
+  { chars = "官邸", reading = "かんてい", meaning = "Official Residence" },
+  { chars = "公邸", reading = "こうてい", meaning = "Official Residence" },
+  { chars = "請願", reading = "せいがん", meaning = "Petition" },
+  { chars = "薬方", reading = "やくほう", meaning = "Prescription" },
+  { chars = "私邸", reading = "してい", meaning = "Private Residence" },
+  { chars = "残余", reading = "ざんよ", meaning = "Remainder" },
+  { chars = "樹脂", reading = "じゅし", meaning = "Resin" },
+  { chars = "律動的", reading = "りつどうてき", meaning = "Rhythmical" },
+  { chars = "亮平", reading = "りょうへい", meaning = "Ryohei" },
+  { chars = "苗", reading = "なえ", meaning = "Seedling" },
+  { chars = "\u301C隻", reading = "せき", meaning = "Ship Counter" },
+  { chars = "皮膚", reading = "ひふ", meaning = "Skin" },
+  { chars = "聡い", reading = "さとい", meaning = "Smart" },
+  { chars = "郊外", reading = "こうがい", meaning = "Suburb" },
+  { chars = "近郊", reading = "きんこう", meaning = "Suburbs" },
+  { chars = "山頂", reading = "さんちょう", meaning = "Summit" },
+  { chars = "召喚", reading = "しょうかん", meaning = "Summon" },
+  { chars = "苗字", reading = "みょうじ", meaning = "Surname" },
+  { chars = "世界恐慌", reading = "せかいきょうこう", meaning = "The Great Depression" },
+  { chars = "脅し", reading = "おどし", meaning = "Threat" },
+  { chars = "沸く", reading = "わく", meaning = "To Boil" },
+  { chars = "召す", reading = "めす", meaning = "To Call" },
+  { chars = "覆う", reading = "おおう", meaning = "To Cover" },
+  { chars = "頂く", reading = "いただく", meaning = "To Humbly Receive" },
+  { chars = "挟む", reading = "はさむ", meaning = "To Put Between" },
+  { chars = "煎る", reading = "いる", meaning = "To Roast" },
+  { chars = "喚く", reading = "わめく", meaning = "To Shout" },
+  { chars = "浸す", reading = "ひたす", meaning = "To Soak" },
+  { chars = "耕す", reading = "たがやす", meaning = "To Till" },
+  { chars = "洗濯する", reading = "せんたくする", meaning = "To Wash" },
+  { chars = "枯れる", reading = "かれる", meaning = "To Wither" },
+  { chars = "不貞", reading = "ふてい", meaning = "Unfaithful" },
+  { chars = "花瓶", reading = "かびん", meaning = "Vase" },
+  { chars = "渦中", reading = "かちゅう", meaning = "Vortex" },
+  { chars = "洗濯機", reading = "せんたくき", meaning = "Washing Machine" },
+  { chars = "渦", reading = "うず", meaning = "Whirlpool" },
+  { chars = "聡明", reading = "そうめい", meaning = "Wise" },
+]

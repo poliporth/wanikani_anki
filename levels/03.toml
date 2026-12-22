@@ -1,0 +1,162 @@
+# WaniKani level 3 -> Anki
+# Source: https://www.wanikani.com/level/3 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 03"
+description = "WaniKani level 3: 27 radicals, 30 kanji, 73 vocabulary. Source: https://www.wanikani.com/level/3"
+tags = ["wanikani", "wk-level-03"]
+output = "wk_level_03.apkg"
+
+[items]
+
+radicals = [
+  { chars = "矢", meaning = "Arrow" },
+  { chars = "明", meaning = "Bright" },
+  { chars = "广", meaning = "Canopy" },
+  { chars = "方", meaning = "Direction" },
+  { chars = "戸", meaning = "Door" },
+  { chars = "干", meaning = "Dry" },
+  { chars = "太", meaning = "Fat" },
+  { chars = "父", meaning = "Father" },
+  { chars = "扌", meaning = "Fingers" },
+  { chars = "毛", meaning = "Fur" },
+  { chars = "𠆢", meaning = "Hat" },
+  { chars = "心", meaning = "Heart" },
+  { chars = "冫", meaning = "Ice" },
+  { chars = "生", meaning = "Life" },
+  { chars = "北", meaning = "North" },
+  { chars = "今", meaning = "Now" },
+  { chars = "古", meaning = "Old" },
+  { chars = "幺", meaning = "Poop" },
+  { chars = "宀", meaning = "Roof" },
+  { chars = "匕", meaning = "Spoon" },
+  { chars = "石", meaning = "Stone" },
+  { chars = "又", meaning = "Stool" },
+  { chars = "用", meaning = "Task" },
+  { chars = "巾", meaning = "Towel" },
+  { chars = "⺌", meaning = "Triceratops" },
+  { chars = "毋", meaning = "Window" },
+  { chars = "夂", meaning = "Winter" },
+]
+
+kanji = [
+  { chars = "矢", reading = "や", meaning = "Arrow" },
+  { chars = "明", reading = "あ", meaning = "Bright" },
+  { chars = "市", reading = "し", meaning = "City" },
+  { chars = "牛", reading = "ぎゅう", meaning = "Cow" },
+  { chars = "切", reading = "せつ", meaning = "Cut" },
+  { chars = "方", reading = "ほう", meaning = "Direction" },
+  { chars = "戸", reading = "と", meaning = "Door" },
+  { chars = "太", reading = "ふと", meaning = "Fat" },
+  { chars = "父", reading = "ちち", meaning = "Father" },
+  { chars = "少", reading = "しょう", meaning = "Few" },
+  { chars = "友", reading = "ゆう", meaning = "Friend" },
+  { chars = "毛", reading = "もう", meaning = "Fur" },
+  { chars = "半", reading = "はん", meaning = "Half" },
+  { chars = "心", reading = "しん", meaning = "Heart" },
+  { chars = "字", reading = "じ", meaning = "Letter" },
+  { chars = "生", reading = "せい", meaning = "Life" },
+  { chars = "台", reading = "だい", meaning = "Machine" },
+  { chars = "母", reading = "はは", meaning = "Mother" },
+  { chars = "午", reading = "ご", meaning = "Noon" },
+  { chars = "北", reading = "きた", meaning = "North" },
+  { chars = "今", reading = "こん", meaning = "Now" },
+  { chars = "古", reading = "こ", meaning = "Old" },
+  { chars = "外", reading = "がい", meaning = "Outside" },
+  { chars = "分", reading = "ぶん", meaning = "Part" },
+  { chars = "引", reading = "ひ", meaning = "Pull" },
+  { chars = "止", reading = "し", meaning = "Stop" },
+  { chars = "用", reading = "よう", meaning = "Task" },
+  { chars = "万", reading = "まん", meaning = "Ten Thousand" },
+  { chars = "広", reading = "ひろ", meaning = "Wide" },
+  { chars = "冬", reading = "ふゆ", meaning = "Winter" },
+]
+
+# "\u301C" is the wave dash used on the page (written as an escape so that it
+# cannot be confused with the full-width tilde).
+vocabulary = [
+  { chars = "少し", reading = "すこし", meaning = "A Little" },
+  { chars = "アメリカ人", reading = "あめりかじん", meaning = "American Person" },
+  { chars = "リンゴ", reading = "リンゴ", meaning = "Apple" },
+  { chars = "矢", reading = "や", meaning = "Arrow" },
+  { chars = "\u301C台", reading = "だい", meaning = "Big Machine Counter" },
+  { chars = "イギリス人", reading = "いぎりすじん", meaning = "British Person" },
+  { chars = "中止", reading = "ちゅうし", meaning = "Cancellation" },
+  { chars = "字", reading = "じ", meaning = "Character" },
+  { chars = "市", reading = "し", meaning = "City" },
+  { chars = "コーヒー", reading = "コーヒー", meaning = "Coffee" },
+  { chars = "牛", reading = "うし", meaning = "Cow" },
+  { chars = "方", reading = "ほう", meaning = "Direction" },
+  { chars = "戸", reading = "と", meaning = "Door" },
+  { chars = "戸口", reading = "とぐち", meaning = "Doorway" },
+  { chars = "生ビール", reading = "なまびーる", meaning = "Draft Beer" },
+  { chars = "山びこ", reading = "やまびこ", meaning = "Echo" },
+  { chars = "太い", reading = "ふとい", meaning = "Fat" },
+  { chars = "父", reading = "ちち", meaning = "Father" },
+  { chars = "お父さん", reading = "おとうさん", meaning = "Father" },
+  { chars = "少ない", reading = "すくない", meaning = "Few" },
+  { chars = "五台", reading = "ごだい", meaning = "Five Machines" },
+  { chars = "外人", reading = "がいじん", meaning = "Foreigner" },
+  { chars = "フランス人", reading = "ふらんすじん", meaning = "French Person" },
+  { chars = "生", reading = "なま", meaning = "Fresh" },
+  { chars = "友人", reading = "ゆうじん", meaning = "Friend" },
+  { chars = "毛", reading = "け", meaning = "Fur" },
+  { chars = "少女", reading = "しょうじょ", meaning = "Girl" },
+  { chars = "半分", reading = "はんぶん", meaning = "Half" },
+  { chars = "半", reading = "はん", meaning = "Half" },
+  { chars = "心", reading = "こころ", meaning = "Heart" },
+  { chars = "こんにちは", reading = "こんにちは", meaning = "Hello" },
+  { chars = "大切", reading = "たいせつ", meaning = "Important" },
+  { chars = "明かり", reading = "あかり", meaning = "Light" },
+  { chars = "ビー玉", reading = "びーだま", meaning = "Marble" },
+  { chars = "お母さん", reading = "おかあさん", meaning = "Mother" },
+  { chars = "母", reading = "はは", meaning = "Mother" },
+  { chars = "市立", reading = "しりつ", meaning = "Municipal" },
+  { chars = "北", reading = "きた", meaning = "North" },
+  { chars = "北口", reading = "きたぐち", meaning = "North Exit" },
+  { chars = "今", reading = "いま", meaning = "Now" },
+  { chars = "\u301C人", reading = "にん", meaning = "Number Of People" },
+  { chars = "大人しい", reading = "おとなしい", meaning = "Obedient" },
+  { chars = "古い", reading = "ふるい", meaning = "Old" },
+  { chars = "十万", reading = "じゅうまん", meaning = "One Hundred Thousand" },
+  { chars = "一台", reading = "いちだい", meaning = "One Machine" },
+  { chars = "人生", reading = "じんせい", meaning = "One's Life" },
+  { chars = "テーブルの上", reading = "てーぶるのうえ", meaning = "On The Table" },
+  { chars = "外", reading = "そと", meaning = "Outside" },
+  { chars = "分", reading = "ぶん", meaning = "Part" },
+  { chars = "シアトル市", reading = "しあとるし", meaning = "Seattle" },
+  { chars = "中古", reading = "ちゅうこ", meaning = "Secondhand" },
+  { chars = "日の出", reading = "ひので", meaning = "Sunrise" },
+  { chars = "用", reading = "よう", meaning = "Task" },
+  { chars = "十台", reading = "じゅうだい", meaning = "Ten Machines" },
+  { chars = "一万", reading = "いちまん", meaning = "Ten Thousand" },
+  { chars = "万", reading = "まん", meaning = "Ten Thousand" },
+  { chars = "今月", reading = "こんげつ", meaning = "This Month" },
+  { chars = "これ", reading = "これ", meaning = "This One" },
+  { chars = "生まれる", reading = "うまれる", meaning = "To Be Born" },
+  { chars = "切る", reading = "きる", meaning = "To Cut" },
+  { chars = "今日", reading = "きょう", meaning = "Today" },
+  { chars = "する", reading = "する", meaning = "To Do" },
+  { chars = "引く", reading = "ひく", meaning = "To Pull" },
+  { chars = "広げる", reading = "ひろげる", meaning = "To Spread Something" },
+  { chars = "止める", reading = "とめる", meaning = "To Stop Something" },
+  { chars = "用いる", reading = "もちいる", meaning = "To Utilize" },
+  { chars = "二万", reading = "にまん", meaning = "Twenty Thousand" },
+  { chars = "二台", reading = "にだい", meaning = "Two Machines" },
+  { chars = "ベッドの下", reading = "べっどのした", meaning = "Under The Bed" },
+  { chars = "いつ", reading = "いつ", meaning = "When" },
+  { chars = "広い", reading = "ひろい", meaning = "Wide" },
+  { chars = "冬", reading = "ふゆ", meaning = "Winter" },
+  { chars = "女の人", reading = "おんなのひと", meaning = "Woman" },
+]

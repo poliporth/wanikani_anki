@@ -1,0 +1,167 @@
+# WaniKani level 50 -> Anki
+# Source: https://www.wanikani.com/level/50 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 50"
+description = "WaniKani level 50: 3 radicals, 35 kanji, 97 vocabulary. Source: https://www.wanikani.com/level/50"
+tags = ["wanikani", "wk-level-50"]
+output = "wk_level_50.apkg"
+
+[items]
+
+radicals = [
+  { chars = "名", meaning = "Name" },
+  { meaning = "Psychopath", found_in = ["鬱"] },
+  { chars = "禺", meaning = "Splinter" },
+]
+
+kanji = [
+  { chars = "偶", reading = "ぐう", meaning = "Accidentally" },
+  { chars = "巧", reading = "こう", meaning = "Adept" },
+  { chars = "鰐", reading = "わに", meaning = "Alligator" },
+  { chars = "把", reading = "は", meaning = "Bundle" },
+  { chars = "駄", reading = "だ", meaning = "Burdensome" },
+  { chars = "洞", reading = "どう", meaning = "Cave" },
+  { chars = "伯", reading = "はく", meaning = "Chief" },
+  { chars = "唐", reading = "とう", meaning = "China" },
+  { chars = "彰", reading = "しょう", meaning = "Clear" },
+  { chars = "漫", reading = "まん", meaning = "Comic" },
+  { chars = "諮", reading = "し", meaning = "Consult" },
+  { chars = "廷", reading = "てい", meaning = "Courts" },
+  { chars = "蟹", reading = "かに", meaning = "Crab" },
+  { chars = "堰", reading = "せき", meaning = "Dam" },
+  { chars = "漂", reading = "ひょう", meaning = "Drift" },
+  { chars = "淀", reading = "よど", meaning = "Eddy" },
+  { chars = "堤", reading = "てい", meaning = "Embankment" },
+  { chars = "后", reading = "こう", meaning = "Empress" },
+  { chars = "疫", reading = "えき", meaning = "Epidemic" },
+  { chars = "翻", reading = "ほん", meaning = "Flip" },
+  { chars = "鬱", reading = "うつ", meaning = "Gloom" },
+  { chars = "涯", reading = "がい", meaning = "Horizon" },
+  { chars = "銘", reading = "めい", meaning = "Inscription" },
+  { chars = "仰", reading = "ぎょう", meaning = "Look Up To" },
+  { chars = "壺", reading = "つぼ", meaning = "Pot" },
+  { chars = "簿", reading = "ぼ", meaning = "Record Book" },
+  { chars = "亭", reading = "てい", meaning = "Restaurant" },
+  { chars = "訂", reading = "てい", meaning = "Revise" },
+  { chars = "壮", reading = "そう", meaning = "Robust" },
+  { chars = "軌", reading = "き", meaning = "Rut" },
+  { chars = "奮", reading = "ふん", meaning = "Stirred Up" },
+  { chars = "峰", reading = "ほう", meaning = "Summit" },
+  { chars = "墳", reading = "ふん", meaning = "Tomb" },
+  { chars = "搬", reading = "はん", meaning = "Transport" },
+  { chars = "邪", reading = "じゃ", meaning = "Wicked" },
+]
+
+# "\u301C" is the wave dash used on the page (written as an escape so that it
+# cannot be confused with the full-width tilde).
+vocabulary = [
+  { chars = "唐突", reading = "とうとつ", meaning = "Abrupt" },
+  { chars = "帳簿", reading = "ちょうぼ", meaning = "Account Book" },
+  { chars = "巧い", reading = "うまい", meaning = "Adept" },
+  { chars = "鰐", reading = "わに", meaning = "Alligator" },
+  { chars = "古墳", reading = "こふん", meaning = "Ancient Tomb" },
+  { chars = "伯母", reading = "おば", meaning = "Aunt" },
+  { chars = "銘柄", reading = "めいがら", meaning = "Brand" },
+  { chars = "偶然", reading = "ぐうぜん", meaning = "By Chance" },
+  { chars = "搬出", reading = "はんしゅつ", meaning = "Carry Out" },
+  { chars = "騎兵", reading = "きへい", meaning = "Cavalry" },
+  { chars = "洞", reading = "ほら", meaning = "Cave" },
+  { chars = "洞穴", reading = "どうけつ", meaning = "Cave" },
+  { chars = "翻意", reading = "ほんい", meaning = "Change One's Mind" },
+  { chars = "伯", reading = "はく", meaning = "Chief" },
+  { chars = "巧妙", reading = "こうみょう", meaning = "Clever" },
+  { chars = "風邪", reading = "かぜ", meaning = "Cold" },
+  { chars = "彩り", reading = "いろどり", meaning = "Coloring" },
+  { chars = "漫才", reading = "まんざい", meaning = "Comic Dialogue" },
+  { chars = "諮問", reading = "しもん", meaning = "Consultation" },
+  { chars = "訂正", reading = "ていせい", meaning = "Correction" },
+  { chars = "\u301C把", reading = "わ", meaning = "Counter For Bundles" },
+  { chars = "法廷", reading = "ほうてい", meaning = "Court" },
+  { chars = "蟹", reading = "かに", meaning = "Crab" },
+  { chars = "皇太子妃", reading = "こうたいしひ", meaning = "Crown Princess" },
+  { chars = "堰", reading = "せき", meaning = "Dam" },
+  { chars = "感銘", reading = "かんめい", meaning = "Deep Impression" },
+  { chars = "悪賢い", reading = "わるがしこい", meaning = "Devious" },
+  { chars = "漂流", reading = "ひょうりゅう", meaning = "Drifting" },
+  { chars = "漂着", reading = "ひょうちゃく", meaning = "Drifting Ashore" },
+  { chars = "銘々", reading = "めいめい", meaning = "Each" },
+  { chars = "堤", reading = "つつみ", meaning = "Embankment" },
+  { chars = "堤防", reading = "ていぼう", meaning = "Embankment" },
+  { chars = "興奮", reading = "こうふん", meaning = "Excitement" },
+  { chars = "殴り合い", reading = "なぐりあい", meaning = "Fistfight" },
+  { chars = "無駄", reading = "むだ", meaning = "Futility" },
+  { chars = "下駄", reading = "げた", meaning = "Geta" },
+  { chars = "鬱陶しい", reading = "うっとうしい", meaning = "Gloomy" },
+  { chars = "鬱気", reading = "うっき", meaning = "Gloomy Mood" },
+  { chars = "把握", reading = "はあく", meaning = "Grasp" },
+  { chars = "墳墓", reading = "ふんぼ", meaning = "Grave" },
+  { chars = "麻布", reading = "あさぬの", meaning = "Hemp Cloth" },
+  { chars = "邪魔", reading = "じゃま", meaning = "Hindrance" },
+  { chars = "空洞", reading = "くうどう", meaning = "Hollow" },
+  { chars = "飢え", reading = "うえ", meaning = "Hunger" },
+  { chars = "免疫", reading = "めんえき", meaning = "Immunity" },
+  { chars = "宮廷", reading = "きゅうてい", meaning = "Imperial Court" },
+  { chars = "疫病", reading = "えきびょう", meaning = "Infectious Disease" },
+  { chars = "無邪気", reading = "むじゃき", meaning = "Innocence" },
+  { chars = "皇后", reading = "こうごう", meaning = "Japanese Empress" },
+  { chars = "壮大", reading = "そうだい", meaning = "Magnificent" },
+  { chars = "漫画", reading = "まんが", meaning = "Manga" },
+  { chars = "連峰", reading = "れんぽう", meaning = "Mountain Range" },
+  { chars = "桑原", reading = "くわばら", meaning = "Mulberry Field" },
+  { chars = "駄目", reading = "だめ", meaning = "Not Good" },
+  { chars = "偶に", reading = "たまに", meaning = "Occasionally" },
+  { chars = "生涯", reading = "しょうがい", meaning = "One's Lifetime" },
+  { chars = "軌道", reading = "きどう", meaning = "Orbit" },
+  { chars = "仰々しい", reading = "ぎょうぎょうしい", meaning = "Pompous" },
+  { chars = "壺", reading = "つぼ", meaning = "Pot" },
+  { chars = "壮年", reading = "そうねん", meaning = "Prime Of Life" },
+  { chars = "表彰", reading = "ひょうしょう", meaning = "Public Acknowledgement" },
+  { chars = "公告", reading = "こうこく", meaning = "Public Notice" },
+  { chars = "検疫", reading = "けんえき", meaning = "Quarantine" },
+  { chars = "輝き", reading = "かがやき", meaning = "Radiance" },
+  { chars = "殴り込み", reading = "なぐりこみ", meaning = "Raid" },
+  { chars = "名簿", reading = "めいぼ", meaning = "Register Of Names" },
+  { chars = "信仰", reading = "しんこう", meaning = "Religious Faith" },
+  { chars = "\u301C亭", reading = "てい", meaning = "Restaurant" },
+  { chars = "改訂版", reading = "かいていばん", meaning = "Revised Edition" },
+  { chars = "律動", reading = "りつどう", meaning = "Rhythm" },
+  { chars = "騎馬", reading = "きば", meaning = "Riding A Horse" },
+  { chars = "奮起", reading = "ふんき", meaning = "Rousing" },
+  { chars = "壮行", reading = "そうこう", meaning = "Send Off" },
+  { chars = "配偶者", reading = "はいぐうしゃ", meaning = "Spouse" },
+  { chars = "盗品", reading = "とうひん", meaning = "Stolen Goods" },
+  { chars = "峰", reading = "みね", meaning = "Summit" },
+  { chars = "仰天", reading = "ぎょうてん", meaning = "Taken Aback" },
+  { chars = "遂げる", reading = "とげる", meaning = "To Accomplish" },
+  { chars = "煮える", reading = "にえる", meaning = "To Be Done Simmering" },
+  { chars = "翻る", reading = "ひるがえる", meaning = "To Billow" },
+  { chars = "諮る", reading = "はかる", meaning = "To Consult With" },
+  { chars = "漂う", reading = "ただよう", meaning = "To Drift" },
+  { chars = "尽くす", reading = "つくす", meaning = "To Exhaust Something" },
+  { chars = "仰ぐ", reading = "あおぐ", meaning = "To Look Up At" },
+  { chars = "溶ける", reading = "とける", meaning = "To Melt" },
+  { chars = "悔やむ", reading = "くやむ", meaning = "To Regret" },
+  { chars = "雪崩れ込む", reading = "なだれこむ", meaning = "To Rush Into" },
+  { chars = "貯える", reading = "たくわえる", meaning = "To Set Aside" },
+  { chars = "脅す", reading = "おどす", meaning = "To Threaten" },
+  { chars = "軌跡", reading = "きせき", meaning = "Track" },
+  { chars = "翻訳", reading = "ほんやく", meaning = "Translation" },
+  { chars = "運搬", reading = "うんぱん", meaning = "Transport" },
+  { chars = "搬送", reading = "はんそう", meaning = "Transportation" },
+  { chars = "伯父", reading = "おじ", meaning = "Uncle" },
+  { chars = "邪", reading = "よこしま", meaning = "Wicked" },
+  { chars = "歳暮", reading = "せいぼ", meaning = "Year End Gift" },
+  { chars = "淀川", reading = "よどがわ", meaning = "Yodogawa" },
+]

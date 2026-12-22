@@ -1,0 +1,145 @@
+# WaniKani level 59 -> Anki
+# Source: https://www.wanikani.com/level/59 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 59"
+description = "WaniKani level 59: 1 radicals, 34 kanji, 80 vocabulary. Source: https://www.wanikani.com/level/59"
+tags = ["wanikani", "wk-level-59"]
+output = "wk_level_59.apkg"
+
+[items]
+
+radicals = [
+  { chars = "下", meaning = "Below" },
+]
+
+kanji = [
+  { chars = "亜", reading = "あ", meaning = "Asia" },
+  { chars = "屯", reading = "とん", meaning = "Barracks" },
+  { chars = "岬", reading = "みさき", meaning = "Cape" },
+  { chars = "鋳", reading = "ちゅう", meaning = "Cast" },
+  { chars = "拙", reading = "せつ", meaning = "Clumsy" },
+  { chars = "詠", reading = "えい", meaning = "Compose" },
+  { chars = "慶", reading = "けい", meaning = "Congratulate" },
+  { chars = "酪", reading = "らく", meaning = "Dairy" },
+  { chars = "篤", reading = "とく", meaning = "Deliberate" },
+  { chars = "侮", reading = "ぶ", meaning = "Despise" },
+  { chars = "堪", reading = "こら", meaning = "Endure" },
+  { chars = "禍", reading = "か", meaning = "Evil" },
+  { chars = "雌", reading = "めす", meaning = "Female" },
+  { chars = "睦", reading = "ぼく", meaning = "Friendly" },
+  { chars = "胆", reading = "たん", meaning = "Guts" },
+  { chars = "擬", reading = "ぎ", meaning = "Imitate" },
+  { chars = "梓", reading = "あずさ", meaning = "Japanese Birch" },
+  { chars = "漆", reading = "しつ", meaning = "Lacquer" },
+  { chars = "閑", reading = "かん", meaning = "Leisure" },
+  { chars = "卑", reading = "ひ", meaning = "Lowly" },
+  { chars = "姻", reading = "いん", meaning = "Marry" },
+  { chars = "峠", reading = "とうげ", meaning = "Mountain Pass" },
+  { chars = "忌", reading = "き", meaning = "Mourning" },
+  { chars = "曹", reading = "そう", meaning = "Official" },
+  { chars = "吟", reading = "ぎん", meaning = "Recital" },
+  { chars = "礁", reading = "しょう", meaning = "Reef" },
+  { chars = "沙", reading = "さ", meaning = "Sand" },
+  { chars = "蔑", reading = "べつ", meaning = "Scorn" },
+  { chars = "汰", reading = "た", meaning = "Select" },
+  { chars = "紡", reading = "ぼう", meaning = "Spinning" },
+  { chars = "遷", reading = "せん", meaning = "Transition" },
+  { chars = "甚", reading = "じん", meaning = "Very" },
+  { chars = "浪", reading = "ろう", meaning = "Wander" },
+  { chars = "崇", reading = "すう", meaning = "Worship" },
+]
+
+vocabulary = [
+  { chars = "環礁", reading = "かんしょう", meaning = "Atoll" },
+  { chars = "一遍に", reading = "いっぺんに", meaning = "At Once" },
+  { chars = "慶事", reading = "けいじ", meaning = "Auspicious Event" },
+  { chars = "梓川", reading = "あずさがわ", meaning = "Azusa River" },
+  { chars = "弁慶", reading = "べんけい", meaning = "Benkei" },
+  { chars = "憂き目", reading = "うきめ", meaning = "Bitterness" },
+  { chars = "大胆", reading = "だいたん", meaning = "Bold" },
+  { chars = "萌え", reading = "もえ", meaning = "Budding" },
+  { chars = "岬", reading = "みさき", meaning = "Cape" },
+  { chars = "鋳造", reading = "ちゅうぞう", meaning = "Casting" },
+  { chars = "変遷", reading = "へんせん", meaning = "Change" },
+  { chars = "慶祝", reading = "けいしゅく", meaning = "Congratulation" },
+  { chars = "慶弔", reading = "けいちょう", meaning = "Congratulations And Condolences" },
+  { chars = "侮蔑", reading = "ぶべつ", meaning = "Contempt" },
+  { chars = "危篤", reading = "きとく", meaning = "Critical Condition" },
+  { chars = "遮断機", reading = "しゃだんき", meaning = "Crossing Gate" },
+  { chars = "酪農", reading = "らくのう", meaning = "Dairy Farming" },
+  { chars = "回忌", reading = "かいき", meaning = "Death Anniversary" },
+  { chars = "詠嘆", reading = "えいたん", meaning = "Deep Feeling" },
+  { chars = "左遷", reading = "させん", meaning = "Demotion" },
+  { chars = "閑散", reading = "かんさん", meaning = "Deserted" },
+  { chars = "落胆", reading = "らくたん", meaning = "Discouragement" },
+  { chars = "擬装", reading = "ぎそう", meaning = "Disguising" },
+  { chars = "東亜", reading = "とうあ", meaning = "East Asia" },
+  { chars = "大腸菌", reading = "だいちょうきん", meaning = "E. Coli" },
+  { chars = "雌", reading = "めす", meaning = "Female" },
+  { chars = "雌花", reading = "めばな", meaning = "Female Flower" },
+  { chars = "一周忌", reading = "いっしゅうき", meaning = "First Anniversary Of Death" },
+  { chars = "取り敢えず", reading = "とりあえず", meaning = "For The Time Being" },
+  { chars = "親睦", reading = "しんぼく", meaning = "Friendship" },
+  { chars = "胆石", reading = "たんせき", meaning = "Gallstones" },
+  { chars = "胆", reading = "たん", meaning = "Guts" },
+  { chars = "不均衡", reading = "ふきんこう", meaning = "Imbalance" },
+  { chars = "模擬", reading = "もぎ", meaning = "Imitation" },
+  { chars = "甚大", reading = "じんだい", meaning = "Immense" },
+  { chars = "侮辱", reading = "ぶじょく", meaning = "Insult" },
+  { chars = "漆黒", reading = "しっこく", meaning = "Jet Black" },
+  { chars = "漆", reading = "うるし", meaning = "Lacquer" },
+  { chars = "漆器", reading = "しっき", meaning = "Lacquerware" },
+  { chars = "法曹", reading = "ほうそう", meaning = "Legal Professional" },
+  { chars = "崇高", reading = "すうこう", meaning = "Loftiness" },
+  { chars = "婚姻", reading = "こんいん", meaning = "Marriage" },
+  { chars = "卑劣", reading = "ひれつ", meaning = "Mean" },
+  { chars = "峠", reading = "とうげ", meaning = "Mountain Pass" },
+  { chars = "忌", reading = "き", meaning = "Mourning" },
+  { chars = "遷都", reading = "せんと", meaning = "Move The Capital" },
+  { chars = "ご無沙汰", reading = "ごぶさた", meaning = "Neglecting To Contact" },
+  { chars = "魂胆", reading = "こんたん", meaning = "Plot" },
+  { chars = "詠歌", reading = "えいか", meaning = "Poem" },
+  { chars = "閑静", reading = "かんせい", meaning = "Quiet" },
+  { chars = "岩礁", reading = "がんしょう", meaning = "Reef" },
+  { chars = "暗礁", reading = "あんしょう", meaning = "Reef" },
+  { chars = "早乙女", reading = "さおとめ", meaning = "Rice Planting Girl" },
+  { chars = "浪人", reading = "ろうにん", meaning = "Ronin" },
+  { chars = "禍根", reading = "かこん", meaning = "Root Of Evil" },
+  { chars = "沙羅", reading = "さら", meaning = "Sara" },
+  { chars = "軽蔑", reading = "けいべつ", meaning = "Scorn" },
+  { chars = "吟味", reading = "ぎんみ", meaning = "Scrutiny" },
+  { chars = "紡績", reading = "ぼうせき", meaning = "Spinning" },
+  { chars = "紡織", reading = "ぼうしょく", meaning = "Spinning And Weaving" },
+  { chars = "駐屯", reading = "ちゅうとん", meaning = "Stationed" },
+  { chars = "卑屈", reading = "ひくつ", meaning = "Subservient" },
+  { chars = "禁忌", reading = "きんき", meaning = "Taboo" },
+  { chars = "詠む", reading = "よむ", meaning = "To Compose" },
+  { chars = "侮る", reading = "あなどる", meaning = "To Despise" },
+  { chars = "堪える", reading = "こらえる", meaning = "To Endure" },
+  { chars = "凹む", reading = "へこむ", meaning = "To Get Dented" },
+  { chars = "紡ぐ", reading = "つむぐ", meaning = "To Spin" },
+  { chars = "凸凹", reading = "でこぼこ", meaning = "Uneven" },
+  { chars = "普遍的", reading = "ふへんてき", meaning = "Universal" },
+  { chars = "忌まわしい", reading = "いまわしい", meaning = "Unpleasant" },
+  { chars = "稚拙", reading = "ちせつ", meaning = "Unskillful" },
+  { chars = "流浪", reading = "るろう", meaning = "Vagrancy" },
+  { chars = "浮浪者", reading = "ふろうしゃ", meaning = "Vagrant" },
+  { chars = "甚だ", reading = "はなはだ", meaning = "Very" },
+  { chars = "放浪", reading = "ほうろう", meaning = "Wandering" },
+  { chars = "戦禍", reading = "せんか", meaning = "War Damages" },
+  { chars = "浪費", reading = "ろうひ", meaning = "Waste" },
+  { chars = "惜しまない", reading = "おしまない", meaning = "Without Sparing" },
+  { chars = "崇拝", reading = "すうはい", meaning = "Worship" },
+]

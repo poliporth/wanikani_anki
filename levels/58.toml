@@ -1,0 +1,148 @@
+# WaniKani level 58 -> Anki
+# Source: https://www.wanikani.com/level/58 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 58"
+description = "WaniKani level 58: 0 radicals, 34 kanji, 84 vocabulary. Source: https://www.wanikani.com/level/58"
+tags = ["wanikani", "wk-level-58"]
+output = "wk_level_58.apkg"
+
+[items]
+
+radicals = [
+]
+
+kanji = [
+  { chars = "陪", reading = "ばい", meaning = "Accompany" },
+  { chars = "扶", reading = "ふ", meaning = "Aid" },
+  { chars = "迭", reading = "てつ", meaning = "Alternate" },
+  { chars = "鶏", reading = "けい", meaning = "Chicken" },
+  { chars = "瑞", reading = "みず", meaning = "Congratulations" },
+  { chars = "暁", reading = "あかつき", meaning = "Dawn" },
+  { chars = "剖", reading = "ぼう", meaning = "Divide" },
+  { chars = "凌", reading = "しの", meaning = "Endure" },
+  { chars = "藩", reading = "はん", meaning = "Fiefdom" },
+  { chars = "譜", reading = "ふ", meaning = "Genealogy" },
+  { chars = "璃", reading = "り", meaning = "Glassy" },
+  { chars = "淑", reading = "しゅく", meaning = "Graceful" },
+  { chars = "傑", reading = "けつ", meaning = "Greatness" },
+  { chars = "瑠", reading = "る", meaning = "Lapis Lazuli" },
+  { chars = "錠", reading = "じょう", meaning = "Lock" },
+  { chars = "媒", reading = "ばい", meaning = "Mediator" },
+  { chars = "濁", reading = "だく", meaning = "Muddy" },
+  { chars = "赦", reading = "しゃ", meaning = "Pardon" },
+  { chars = "戯", reading = "ぎ", meaning = "Play" },
+  { chars = "隆", reading = "りゅう", meaning = "Prosperity" },
+  { chars = "享", reading = "きょう", meaning = "Receive" },
+  { chars = "嘱", reading = "しょく", meaning = "Request" },
+  { chars = "肖", reading = "しょう", meaning = "Resemblance" },
+  { chars = "憤", reading = "ふん", meaning = "Resent" },
+  { chars = "朽", reading = "きゅう", meaning = "Rot" },
+  { chars = "奔", reading = "ほん", meaning = "Run" },
+  { chars = "帆", reading = "はん", meaning = "Sail" },
+  { chars = "菅", reading = "すが", meaning = "Sedge" },
+  { chars = "酌", reading = "しゃく", meaning = "Serve" },
+  { chars = "殻", reading = "かく", meaning = "Shell" },
+  { chars = "慨", reading = "がい", meaning = "Sigh" },
+  { chars = "椎", reading = "つい", meaning = "Spine" },
+  { chars = "窃", reading = "せつ", meaning = "Steal" },
+  { chars = "硫", reading = "りゅう", meaning = "Sulfur" },
+]
+
+vocabulary = [
+  { chars = "扶助", reading = "ふじょ", meaning = "Aid" },
+  { chars = "恩赦", reading = "おんしゃ", meaning = "Amnesty" },
+  { chars = "憤慨", reading = "ふんがい", meaning = "Anger" },
+  { chars = "解剖", reading = "かいぼう", meaning = "Autopsy" },
+  { chars = "拍子", reading = "ひょうし", meaning = "Beat" },
+  { chars = "瑠璃色", reading = "るりいろ", meaning = "Bright Blue" },
+  { chars = "触媒", reading = "しょくばい", meaning = "Catalyst" },
+  { chars = "鶏", reading = "にわとり", meaning = "Chicken" },
+  { chars = "鶏卵", reading = "けいらん", meaning = "Chicken Egg" },
+  { chars = "養鶏", reading = "ようけい", meaning = "Chicken Farming" },
+  { chars = "鶏肉", reading = "とりにく", meaning = "Chicken Meat" },
+  { chars = "年譜", reading = "ねんぷ", meaning = "Chronological Record" },
+  { chars = "暁", reading = "あかつき", meaning = "Dawn" },
+  { chars = "老朽", reading = "ろうきゅう", meaning = "Decrepit" },
+  { chars = "戯曲", reading = "ぎきょく", meaning = "Drama" },
+  { chars = "呆気", reading = "あっけ", meaning = "Dumbfounded" },
+  { chars = "地殻", reading = "ちかく", meaning = "Earth's Crust" },
+  { chars = "東方", reading = "とうほう", meaning = "Eastward" },
+  { chars = "享受", reading = "きょうじゅ", meaning = "Enjoyment" },
+  { chars = "晩酌", reading = "ばんしゃく", meaning = "Evening Drink" },
+  { chars = "藩主", reading = "はんしゅ", meaning = "Feudal Lord" },
+  { chars = "藩", reading = "はん", meaning = "Fiefdom" },
+  { chars = "容赦", reading = "ようしゃ", meaning = "Forgiveness" },
+  { chars = "瑞々しい", reading = "みずみずしい", meaning = "Fresh" },
+  { chars = "紳士協定", reading = "しんしきょうてい", meaning = "Gentlemen's Agreement" },
+  { chars = "淑やか", reading = "しとやか", meaning = "Graceful" },
+  { chars = "手錠", reading = "てじょう", meaning = "Handcuffs" },
+  { chars = "縛り首", reading = "しばりくび", meaning = "Hanging" },
+  { chars = "豪傑", reading = "ごうけつ", meaning = "Hero" },
+  { chars = "呆け", reading = "ぼけ", meaning = "Idiot" },
+  { chars = "不朽", reading = "ふきゅう", meaning = "Immortal" },
+  { chars = "媒介", reading = "ばいかい", meaning = "Intermediary" },
+  { chars = "浄瑠璃", reading = "じょうるり", meaning = "Joruri" },
+  { chars = "陪審", reading = "ばいしん", meaning = "Jury" },
+  { chars = "淑女", reading = "しゅくじょ", meaning = "Lady" },
+  { chars = "系譜", reading = "けいふ", meaning = "Lineage" },
+  { chars = "錠", reading = "じょう", meaning = "Lock" },
+  { chars = "酌量", reading = "しゃくりょう", meaning = "Making Allowances" },
+  { chars = "傑作", reading = "けっさく", meaning = "Masterpiece" },
+  { chars = "媒体", reading = "ばいたい", meaning = "Media" },
+  { chars = "濁流", reading = "だくりゅう", meaning = "Muddy Current" },
+  { chars = "楽譜", reading = "がくふ", meaning = "Musical Score" },
+  { chars = "辛勝", reading = "しんしょう", meaning = "Narrow Victory" },
+  { chars = "管弦楽", reading = "かんげんがく", meaning = "Orchestral Music" },
+  { chars = "赦免", reading = "しゃめん", meaning = "Pardon" },
+  { chars = "嘱託", reading = "しょくたく", meaning = "Part Time Employee" },
+  { chars = "錠剤", reading = "じょうざい", meaning = "Pill" },
+  { chars = "遊戯", reading = "ゆうぎ", meaning = "Play" },
+  { chars = "汚濁", reading = "おだく", meaning = "Pollution" },
+  { chars = "肖像", reading = "しょうぞう", meaning = "Portrait" },
+  { chars = "酌", reading = "しゃく", meaning = "Pouring Alcohol" },
+  { chars = "隆盛", reading = "りゅうせい", meaning = "Prosperity" },
+  { chars = "隆起", reading = "りゅうき", meaning = "Protuberance" },
+  { chars = "憤り", reading = "いきどおり", meaning = "Resentment" },
+  { chars = "更迭", reading = "こうてつ", meaning = "Reshuffle" },
+  { chars = "諦観", reading = "ていかん", meaning = "Resignation" },
+  { chars = "奔走", reading = "ほんそう", meaning = "Running About" },
+  { chars = "帆", reading = "ほ", meaning = "Sail" },
+  { chars = "帆走", reading = "はんそう", meaning = "Sailing" },
+  { chars = "縫目", reading = "ぬいめ", meaning = "Seam" },
+  { chars = "譜面", reading = "ふめん", meaning = "Sheet Music" },
+  { chars = "殻", reading = "から", meaning = "Shell" },
+  { chars = "棋譜", reading = "きふ", meaning = "Shogi Game Records" },
+  { chars = "絹糸", reading = "けんし", meaning = "Silk Thread" },
+  { chars = "金縛り", reading = "かなしばり", meaning = "Sleep Paralysis" },
+  { chars = "脊椎", reading = "せきつい", meaning = "Spine" },
+  { chars = "弦楽器", reading = "げんがっき", meaning = "Stringed Instrument" },
+  { chars = "感慨", reading = "かんがい", meaning = "Strong Feelings" },
+  { chars = "菅原", reading = "すがはら", meaning = "Sugahara" },
+  { chars = "硫酸", reading = "りゅうさん", meaning = "Sulfuric Acid" },
+  { chars = "扶養", reading = "ふよう", meaning = "Support" },
+  { chars = "執行猶予", reading = "しっこうゆうよ", meaning = "Suspended Sentence" },
+  { chars = "起訴猶予", reading = "きそゆうよ", meaning = "Suspension Of Indictment" },
+  { chars = "窃盗", reading = "せっとう", meaning = "Theft" },
+  { chars = "呆れ返る", reading = "あきれかえる", meaning = "To Be Utterly Amazed" },
+  { chars = "朽ちる", reading = "くちる", meaning = "To Decay" },
+  { chars = "凌ぐ", reading = "しのぐ", meaning = "To Endure" },
+  { chars = "濁す", reading = "にごす", meaning = "To Make Cloudy" },
+  { chars = "戯れる", reading = "たわむれる", meaning = "To Play With" },
+  { chars = "酌む", reading = "くむ", meaning = "To Serve" },
+  { chars = "飽くまでも", reading = "あくまでも", meaning = "To The Last" },
+  { chars = "勿体ない", reading = "もったいない", meaning = "Wasteful" },
+  { chars = "飽き", reading = "あき", meaning = "Weariness" },
+  { chars = "奔放", reading = "ほんぽう", meaning = "Wild" },
+]

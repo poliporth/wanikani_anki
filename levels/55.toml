@@ -1,0 +1,150 @@
+# WaniKani level 55 -> Anki
+# Source: https://www.wanikani.com/level/55 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 55"
+description = "WaniKani level 55: 2 radicals, 34 kanji, 84 vocabulary. Source: https://www.wanikani.com/level/55"
+tags = ["wanikani", "wk-level-55"]
+output = "wk_level_55.apkg"
+
+[items]
+
+radicals = [
+  { chars = "疑", meaning = "Doubt" },
+  { chars = "感", meaning = "Feeling" },
+]
+
+kanji = [
+  { chars = "累", reading = "るい", meaning = "Accumulate" },
+  { chars = "伏", reading = "ふく", meaning = "Bow" },
+  { chars = "虜", reading = "りょ", meaning = "Captive" },
+  { chars = "循", reading = "じゅん", meaning = "Circulation" },
+  { chars = "粗", reading = "そ", meaning = "Coarse" },
+  { chars = "凝", reading = "ぎょう", meaning = "Congeal" },
+  { chars = "栓", reading = "せん", meaning = "Cork" },
+  { chars = "瑛", reading = "えい", meaning = "Crystal" },
+  { chars = "旦", reading = "たん", meaning = "Dawn" },
+  { chars = "奉", reading = "ほう", meaning = "Dedicate" },
+  { chars = "遼", reading = "りょう", meaning = "Distant" },
+  { chars = "郭", reading = "かく", meaning = "Enclosure" },
+  { chars = "抹", reading = "まつ", meaning = "Erase" },
+  { chars = "佳", reading = "か", meaning = "Excellent" },
+  { chars = "惜", reading = "せき", meaning = "Frugal" },
+  { chars = "憂", reading = "ゆう", meaning = "Grief" },
+  { chars = "悼", reading = "とう", meaning = "Grieve" },
+  { chars = "癒", reading = "ゆ", meaning = "Healing" },
+  { chars = "栃", reading = "とち", meaning = "Horse Chestnut" },
+  { chars = "龍", reading = "りゅう", meaning = "Imperial" },
+  { chars = "弥", reading = "や", meaning = "Increasing" },
+  { chars = "髄", reading = "ずい", meaning = "Marrow" },
+  { chars = "勿", reading = "もち", meaning = "Must Not" },
+  { chars = "傍", reading = "ぼう", meaning = "Nearby" },
+  { chars = "愉", reading = "ゆ", meaning = "Pleasant" },
+  { chars = "赴", reading = "ふ", meaning = "Proceed" },
+  { chars = "憾", reading = "かん", meaning = "Remorse" },
+  { chars = "朴", reading = "ぼく", meaning = "Simple" },
+  { chars = "該", reading = "がい", meaning = "The Above" },
+  { chars = "之", reading = "これ", meaning = "This" },
+  { chars = "鎮", reading = "ちん", meaning = "Tranquilize" },
+  { chars = "尿", reading = "にょう", meaning = "Urine" },
+  { chars = "賓", reading = "ひん", meaning = "Vip" },
+  { chars = "那", reading = "な", meaning = "What" },
+]
+
+vocabulary = [
+  { chars = "累積", reading = "るいせき", meaning = "Accumulation" },
+  { chars = "癒着", reading = "ゆちゃく", meaning = "Adhesion" },
+  { chars = "一抹", reading = "いちまつ", meaning = "A Little" },
+  { chars = "伏兵", reading = "ふくへい", meaning = "Ambush" },
+  { chars = "憂慮", reading = "ゆうりょ", meaning = "Anxiety" },
+  { chars = "信奉", reading = "しんぽう", meaning = "Belief" },
+  { chars = "骨髄", reading = "こつずい", meaning = "Bone Marrow" },
+  { chars = "栓抜き", reading = "せんぬき", meaning = "Bottle Opener" },
+  { chars = "虜", reading = "とりこ", meaning = "Captive" },
+  { chars = "循環", reading = "じゅんかん", meaning = "Circulation" },
+  { chars = "粗い", reading = "あらい", meaning = "Coarse" },
+  { chars = "粗悪", reading = "そあく", meaning = "Coarse" },
+  { chars = "潜伏", reading = "せんぷく", meaning = "Conceal" },
+  { chars = "哀悼", reading = "あいとう", meaning = "Condolence" },
+  { chars = "栓", reading = "せん", meaning = "Cork" },
+  { chars = "該当", reading = "がいとう", meaning = "Correspond" },
+  { chars = "累計", reading = "るいけい", meaning = "Cumulative Total" },
+  { chars = "奉納", reading = "ほうのう", meaning = "Dedication" },
+  { chars = "憂鬱", reading = "ゆううつ", meaning = "Depression" },
+  { chars = "洗浄剤", reading = "せんじょうざい", meaning = "Detergent" },
+  { chars = "瑛斗", reading = "えいと", meaning = "Eito" },
+  { chars = "抹消", reading = "まっしょう", meaning = "Erase" },
+  { chars = "真髄", reading = "しんずい", meaning = "Essence" },
+  { chars = "悪因悪果", reading = "あくいんあっか", meaning = "Evil Breeds Evil" },
+  { chars = "佳作", reading = "かさく", meaning = "Fine Work" },
+  { chars = "伏線", reading = "ふくせん", meaning = "Foreshadowing" },
+  { chars = "唐揚げ", reading = "からあげ", meaning = "Fried Chicken" },
+  { chars = "来賓", reading = "らいひん", meaning = "Guest" },
+  { chars = "賓客", reading = "ひんきゃく", meaning = "Guest Of Honor" },
+  { chars = "治癒", reading = "ちゆ", meaning = "Healing" },
+  { chars = "不等", reading = "ふとう", meaning = "Inequality" },
+  { chars = "重鎮", reading = "じゅうちん", meaning = "Leader" },
+  { chars = "傍観", reading = "ぼうかん", meaning = "Look On" },
+  { chars = "惜敗", reading = "せきはい", meaning = "Loss Of A Close Game" },
+  { chars = "旦那", reading = "だんな", meaning = "Master" },
+  { chars = "抹茶", reading = "まっちゃ", meaning = "Matcha" },
+  { chars = "傍受", reading = "ぼうじゅ", meaning = "Monitoring" },
+  { chars = "追悼", reading = "ついとう", meaning = "Mourning" },
+  { chars = "赴任", reading = "ふにん", meaning = "Move For A Different Job" },
+  { chars = "傍", reading = "そば", meaning = "Near" },
+  { chars = "元旦", reading = "がんたん", meaning = "New Year's Day" },
+  { chars = "貴賓", reading = "きひん", meaning = "Noble Visitor" },
+  { chars = "抹殺", reading = "まっさつ", meaning = "Obliteration" },
+  { chars = "勿論", reading = "もちろん", meaning = "Of Course" },
+  { chars = "老舗", reading = "しにせ", meaning = "Old Shop" },
+  { chars = "一旦", reading = "いったん", meaning = "Once" },
+  { chars = "輪郭", reading = "りんかく", meaning = "Outline" },
+  { chars = "瓜実顔", reading = "うりざねがお", meaning = "Oval Face" },
+  { chars = "鎮痛剤", reading = "ちんつうざい", meaning = "Painkiller" },
+  { chars = "憂国", reading = "ゆうこく", meaning = "Patriotic Concern" },
+  { chars = "愉快", reading = "ゆかい", meaning = "Pleasant" },
+  { chars = "捕虜", reading = "ほりょ", meaning = "Prisoner Of War" },
+  { chars = "南瓜", reading = "かぼちゃ", meaning = "Pumpkin" },
+  { chars = "遺憾", reading = "いかん", meaning = "Regrettable" },
+  { chars = "鎮魂", reading = "ちんこん", meaning = "Repose Of Souls" },
+  { chars = "粗野", reading = "そや", meaning = "Rustic" },
+  { chars = "遼太", reading = "りょうた", meaning = "Ryota" },
+  { chars = "奉公", reading = "ほうこう", meaning = "Service" },
+  { chars = "奉仕", reading = "ほうし", meaning = "Service" },
+  { chars = "素朴", reading = "そぼく", meaning = "Simple" },
+  { chars = "丹誠", reading = "たんせい", meaning = "Sincerity" },
+  { chars = "荘厳", reading = "そうごん", meaning = "Solemn" },
+  { chars = "凝固", reading = "ぎょうこ", meaning = "Solidify" },
+  { chars = "凝視", reading = "ぎょうし", meaning = "Stare" },
+  { chars = "国賓", reading = "こくひん", meaning = "State Guest" },
+  { chars = "継父", reading = "けいふ", meaning = "Stepfather" },
+  { chars = "累進", reading = "るいしん", meaning = "Successive Promotion" },
+  { chars = "鎮圧", reading = "ちんあつ", meaning = "Suppression" },
+  { chars = "降伏", reading = "こうふく", meaning = "Surrender" },
+  { chars = "之", reading = "これ", meaning = "This" },
+  { chars = "鎮める", reading = "しずめる", meaning = "To Appease" },
+  { chars = "憂える", reading = "うれえる", meaning = "To Be Anxious" },
+  { chars = "惜しむ", reading = "おしむ", meaning = "To Be Frugal" },
+  { chars = "凝る", reading = "こる", meaning = "To Be Passionate About" },
+  { chars = "栃木県", reading = "とちぎけん", meaning = "Tochigi Prefecture" },
+  { chars = "牛耳る", reading = "ぎゅうじる", meaning = "To Control" },
+  { chars = "据え付ける", reading = "すえつける", meaning = "To Install" },
+  { chars = "伏せる", reading = "ふせる", meaning = "To Lay Face Down" },
+  { chars = "起伏", reading = "きふく", meaning = "Undulation" },
+  { chars = "尿", reading = "にょう", meaning = "Urine" },
+  { chars = "躍如", reading = "やくじょ", meaning = "Vividly Depicted" },
+  { chars = "山葵", reading = "わさび", meaning = "Wasabi" },
+  { chars = "披露宴", reading = "ひろうえん", meaning = "Wedding Reception" },
+  { chars = "弥生", reading = "やよい", meaning = "Yayoi Period" },
+]

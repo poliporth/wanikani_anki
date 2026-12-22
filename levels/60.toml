@@ -1,0 +1,143 @@
+# WaniKani level 60 -> Anki
+# Source: https://www.wanikani.com/level/60 (page read on 2026-12-22)
+#
+# Every list below is in the order of the page. The build gives the new cards
+# exactly this order: radicals, then kanji, then vocabulary, one card per item
+# (reading and meaning are recalled together). Move a line to change the study order.
+#
+# Per entry:  chars    the item as written on the page
+#             meaning  primary meaning on the page
+#             reading  primary reading on the page (kanji and vocabulary)
+# Radicals without a Unicode character use `found_in` (kanji that contain it)
+# and may use `image = "media/<file>"` (a picture you saved yourself).
+# Links to the WaniKani pages are derived from chars / meaning.
+
+[deck]
+name = "WaniKani::Level 60"
+description = "WaniKani level 60: 0 radicals, 33 kanji, 78 vocabulary. Source: https://www.wanikani.com/level/60"
+tags = ["wanikani", "wk-level-60"]
+output = "wk_level_60.apkg"
+
+[items]
+
+radicals = [
+]
+
+kanji = [
+  { chars = "煩", reading = "はん", meaning = "Annoy" },
+  { chars = "款", reading = "かん", meaning = "Article" },
+  { chars = "蛮", reading = "ばん", meaning = "Barbarian" },
+  { chars = "廉", reading = "れん", meaning = "Bargain" },
+  { chars = "劾", reading = "がい", meaning = "Censure" },
+  { chars = "某", reading = "ぼう", meaning = "Certain" },
+  { chars = "矯", reading = "きょう", meaning = "Correct" },
+  { chars = "痢", reading = "り", meaning = "Diarrhea" },
+  { chars = "逝", reading = "せい", meaning = "Die" },
+  { chars = "漸", reading = "ようや", meaning = "Gradually" },
+  { chars = "升", reading = "ます", meaning = "Grid" },
+  { chars = "婿", reading = "むこ", meaning = "Groom" },
+  { chars = "匿", reading = "とく", meaning = "Hide" },
+  { chars = "謹", reading = "きん", meaning = "Humble" },
+  { chars = "藍", reading = "あい", meaning = "Indigo" },
+  { chars = "桟", reading = "さん", meaning = "Jetty" },
+  { chars = "庄", reading = "しょう", meaning = "Manor" },
+  { chars = "殉", reading = "じゅん", meaning = "Martyr" },
+  { chars = "坑", reading = "こう", meaning = "Pit" },
+  { chars = "罷", reading = "ひ", meaning = "Quit" },
+  { chars = "妄", reading = "もう", meaning = "Reckless" },
+  { chars = "漣", reading = "れん", meaning = "Ripples" },
+  { chars = "藻", reading = "そう", meaning = "Seaweed" },
+  { chars = "泌", reading = "ひ", meaning = "Secrete" },
+  { chars = "唄", reading = "うた", meaning = "Shamisen Song" },
+  { chars = "畔", reading = "はん", meaning = "Shore" },
+  { chars = "倹", reading = "けん", meaning = "Thrifty" },
+  { chars = "拷", reading = "ごう", meaning = "Torture" },
+  { chars = "醜", reading = "しゅう", meaning = "Ugly" },
+  { chars = "冥", reading = "めい", meaning = "Underworld" },
+  { chars = "渓", reading = "けい", meaning = "Valley" },
+  { chars = "寡", reading = "か", meaning = "Widow" },
+  { chars = "慕", reading = "ぼ", meaning = "Yearn For" },
+]
+
+# "\u301C" is the wave dash used on the page (written as an escape so that it
+# cannot be confused with the full-width tilde).
+vocabulary = [
+  { chars = "某国", reading = "ぼうこく", meaning = "A Certain Country" },
+  { chars = "某氏", reading = "ぼうし", meaning = "A Certain Person" },
+  { chars = "某所", reading = "ぼうしょ", meaning = "A Certain Place" },
+  { chars = "約款", reading = "やっかん", meaning = "Agreement" },
+  { chars = "解剖学", reading = "かいぼうがく", meaning = "Anatomy" },
+  { chars = "匿名", reading = "とくめい", meaning = "Anonymity" },
+  { chars = "定款", reading = "ていかん", meaning = "Articles Of Incorporation" },
+  { chars = "蛮行", reading = "ばんこう", meaning = "Barbarism" },
+  { chars = "叩頭", reading = "こうとう", meaning = "Bow" },
+  { chars = "花婿", reading = "はなむこ", meaning = "Bridegroom" },
+  { chars = "煩忙", reading = "はんぼう", meaning = "Busy" },
+  { chars = "某\u301C", reading = "ぼう", meaning = "Certain" },
+  { chars = "吸い殻", reading = "すいがら", meaning = "Cigarette Butt" },
+  { chars = "煩雑", reading = "はんざつ", meaning = "Complex" },
+  { chars = "矯正", reading = "きょうせい", meaning = "Correction" },
+  { chars = "逝去", reading = "せいきょ", meaning = "Death" },
+  { chars = "感慨無量", reading = "かんがいむりょう", meaning = "Deep Emotion" },
+  { chars = "感慨深い", reading = "かんがいぶかい", meaning = "Deeply Moving" },
+  { chars = "妄想", reading = "もうそう", meaning = "Delusion" },
+  { chars = "下痢", reading = "げり", meaning = "Diarrhea" },
+  { chars = "罷免", reading = "ひめん", meaning = "Dismissal" },
+  { chars = "殉職", reading = "じゅんしょく", meaning = "Dying In The Line Of Duty" },
+  { chars = "赤痢", reading = "せきり", meaning = "Dysentery" },
+  { chars = "申し申し", reading = "もうしもうし", meaning = "Excuse Me" },
+  { chars = "漸く", reading = "ようやく", meaning = "Finally" },
+  { chars = "升", reading = "ます", meaning = "Grid" },
+  { chars = "謹賀新年", reading = "きんがしんねん", meaning = "Happy New Year" },
+  { chars = "首班", reading = "しゅはん", meaning = "Head" },
+  { chars = "隠匿", reading = "いんとく", meaning = "Hide" },
+  { chars = "婿", reading = "むこ", meaning = "Husband" },
+  { chars = "弾劾", reading = "だんがい", meaning = "Impeachment" },
+  { chars = "藍", reading = "あい", meaning = "Indigo" },
+  { chars = "湖畔", reading = "こはん", meaning = "Lake Shore" },
+  { chars = "領袖", reading = "りょうしゅう", meaning = "Leader" },
+  { chars = "長唄", reading = "ながうた", meaning = "Long Shamisen Song" },
+  { chars = "廉価", reading = "れんか", meaning = "Low Price" },
+  { chars = "庄園", reading = "しょうえん", meaning = "Manor" },
+  { chars = "帆柱", reading = "ほばしら", meaning = "Mast" },
+  { chars = "渓流", reading = "けいりゅう", meaning = "Mountain Stream" },
+  { chars = "煩い", reading = "うるさい", meaning = "Noisy" },
+  { chars = "管弦楽団", reading = "かんげんがくだん", meaning = "Orchestra" },
+  { chars = "桟橋", reading = "さんばし", meaning = "Pier" },
+  { chars = "戯れ", reading = "たわむれ", meaning = "Play" },
+  { chars = "冥王星", reading = "めいおうせい", meaning = "Pluto" },
+  { chars = "冥土", reading = "めいど", meaning = "Realm Of The Dead" },
+  { chars = "容赦なく", reading = "ようしゃなく", meaning = "Relentlessly" },
+  { chars = "漣斗", reading = "れんと", meaning = "Rento" },
+  { chars = "帆船", reading = "はんせん", meaning = "Sailboat" },
+  { chars = "野蛮", reading = "やばん", meaning = "Savage" },
+  { chars = "醜聞", reading = "しゅうぶん", meaning = "Scandal" },
+  { chars = "海藻", reading = "かいそう", meaning = "Seaweed" },
+  { chars = "藻", reading = "も", meaning = "Seaweed" },
+  { chars = "分泌", reading = "ぶんぴつ", meaning = "Secretion" },
+  { chars = "醜態", reading = "しゅうたい", meaning = "Shameful Sight" },
+  { chars = "唄", reading = "うた", meaning = "Shamisen Song" },
+  { chars = "寡黙", reading = "かもく", meaning = "Silent" },
+  { chars = "某", reading = "なにがし", meaning = "Someone Or Other" },
+  { chars = "娘婿", reading = "むすめむこ", meaning = "Son In Law" },
+  { chars = "南蛮", reading = "なんばん", meaning = "Southern Barbarians" },
+  { chars = "升目", reading = "ますめ", meaning = "Square" },
+  { chars = "硫黄", reading = "いおう", meaning = "Sulfur" },
+  { chars = "悪戯", reading = "いたずら", meaning = "Tease" },
+  { chars = "倹約", reading = "けんやく", meaning = "Thrift" },
+  { chars = "慕う", reading = "したう", meaning = "To Adore" },
+  { chars = "濁る", reading = "にごる", meaning = "To Become Clouded" },
+  { chars = "詠う", reading = "うたう", meaning = "To Compose" },
+  { chars = "酌み交わす", reading = "くみかわす", meaning = "To Drink Together" },
+  { chars = "拷問", reading = "ごうもん", meaning = "Torture" },
+  { chars = "蔑む", reading = "さげすむ", meaning = "To Scorn" },
+  { chars = "唄う", reading = "うたう", meaning = "To Sing" },
+  { chars = "坑道", reading = "こうどう", meaning = "Tunnel" },
+  { chars = "醜悪", reading = "しゅうあく", meaning = "Ugly" },
+  { chars = "醜い", reading = "みにくい", meaning = "Ugly" },
+  { chars = "冥界", reading = "めいかい", meaning = "Underworld" },
+  { chars = "泌尿器", reading = "ひにょうき", meaning = "Urinary Organs" },
+  { chars = "渓谷", reading = "けいこく", meaning = "Valley" },
+  { chars = "寡婦", reading = "かふ", meaning = "Widow" },
+  { chars = "思慕", reading = "しぼ", meaning = "Yearning" },
+]
