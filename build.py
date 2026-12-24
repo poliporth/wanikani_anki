@@ -9,7 +9,7 @@ classic collection.anki2 layout, which every current Anki imports. It carries:
     reading and meaning are recalled together,
   * the "WaniKani SRS" deck preset (import it with "Import any deck presets"),
   * the notes, with new-card positions that follow the order of the level file.
-Ids and guids are stable, so re-importing a rebuilt file updates instead of duplicating.
+Guids is stable, so re-importing a rebuilt file updates instead of duplicating.
 
 It also writes the wk_stages/ add-on (beside this script, or --addon-dir): it installs the stage
 scheduler (buttons 1/2 = one stage down, 3/4 = one stage up) into Custom Scheduling and tags every
@@ -84,10 +84,6 @@ LATEX_POST = "\\end{document}"
 
 def die(msg: str) -> "NoReturn":  # noqa: F821
     sys.exit(f"error: {msg}")
-
-
-def stable_id(text: str) -> int:
-    return int(hashlib.sha1(text.encode("utf-8")).hexdigest()[:12], 16) + 2
 
 
 def make_guid(text: str) -> str:
@@ -264,10 +260,10 @@ def build(level_path: Path, common_path: Path, out_path: Path) -> list[tuple[str
     for i in range(1, len(parts) + 1):
         name = "::".join(parts[:i])
         leaf = i == len(parts)
-        did = deck["id"] if leaf else stable_id("deck:" + name)
+        did = next(ids)
         decks[str(did)] = deck_json(did, name, preset["id"],
                                     deck.get("description", "") if leaf else "", now)
-    deck_id = deck["id"]
+    deck_id = did
 
     models = {str(nt["id"]): model_json(nt, deck_id, now)}
     dconf = {"1": default_preset_json(now), str(preset["id"]): preset_json(preset, now)}
