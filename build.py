@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile a WaniKani level TOML into an Anki .apkg.
 
-    python3 build.py levels/12.toml [-o out.apkg] [--common layout.toml]
+    python3 build.py levels/*.toml [-o out.apkg] [--common layout.toml]
 
 Standard library only (Python 3.11+ for tomllib). The package is written in the
 classic collection.anki2 layout, which every current Anki imports. It carries:
@@ -11,7 +11,7 @@ classic collection.anki2 layout, which every current Anki imports. It carries:
   * the notes, with new-card positions that follow the order of the level file.
 Guids is stable, so re-importing a rebuilt file updates instead of duplicating.
 
-It also writes the wk_stages/ add-on (beside this script, or --addon-dir): it installs the stage
+It also writes the wk_stages/ add-on (in build/, or --addon-dir): it installs the stage
 scheduler (buttons 1/2 = one stage down, 3/4 = one stage up) into Custom Scheduling and tags every
 WaniKani note with its current stage, so the Browser can show and sort by it.
 """
@@ -29,6 +29,7 @@ import sys
 import tempfile
 import time
 import zipfile
+import os
 from pathlib import Path
 from urllib.parse import quote
 
@@ -592,27 +593,27 @@ def write_scheduler(common: dict, folder: Path) -> Path:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("level", type=Path, help="level TOML, e.g. levels/12.toml")
-    ap.add_argument("-o", "--output", type=Path, help="output .apkg (default: [deck].output next to the level file)")
+    ap.add_argument("-o", "--output", type=Path, help="output .apkg (default: [deck].output in build/)")
     ap.add_argument("--common", type=Path, default=Path(__file__).with_name("layout.toml"),
                     help="shared note type + preset TOML (default: layout.toml beside this script)")
-    ap.add_argument("--addon-dir", type=Path, default=Path(__file__).resolve().parent / "wk_stages",
-                    help="where to write the Anki add-on (default: wk_stages beside this script)")
+    ap.add_argument("--addon-dir", type=Path, default=Path(__file__).resolve().parent / "build" / "wk_stages",
+                    help="where to write the Anki add-on (default: build/wk_stages)")
     a = ap.parse_args()
 
     level = tomllib.loads(a.level.read_text("utf-8"))
-    out = a.output or a.level.parent / level["deck"].get("output", a.level.stem + ".apkg")
+    out = a.output or Path(__file__).resolve().parent / "build" / level["deck"].get("output", a.level.stem + ".apkg")
     order = build(a.level, a.common, out)
     verify(out, order)
     addon = write_scheduler(tomllib.loads(a.common.read_text("utf-8")), a.addon_dir)
 
     counts = {k: sum(1 for x in order if x[0] == k) for k in ("Radical", "Kanji", "Vocabulary")}
-    print(f"wrote {out}")
+    print(f"wrote {os.path.relpath(out)}")
     print(f"  items: {counts['Radical']} radicals, {counts['Kanji']} kanji, {counts['Vocabulary']} vocabulary"
           f"  ->  {len(order)} cards")
     print("  first cards in study order:")
     for kind, text in order[:6]:
         print(f"    {kind:<10} {text}")
-    print(f"wrote {addon}/  (Anki add-on: stage scheduler + stage tags; copy it into Anki's addons21 folder)")
+    print(f"wrote {os.path.relpath(addon)}/ (Anki add-on: stage scheduler + stage tags; copy it into Anki's addons21 folder)")
 
 
 if __name__ == "__main__":
